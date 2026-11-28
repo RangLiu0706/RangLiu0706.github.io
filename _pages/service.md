@@ -5,6 +5,8 @@ permalink: /service/
 sidebar: true
 ---
 
+<h1 class="interior-title">Service &amp; Talks</h1>
+
 <nav class="subnav subnav--service" aria-label="Service and talks sections">
   <ul>
     <li><a href="#editorial-service" target="_self"><i class="fas fa-edit nav-icon" aria-hidden="true"></i> Editorial</a></li>
@@ -16,53 +18,86 @@ sidebar: true
   </ul>
 </nav>
 
-<h1 id="professional-service"><i class="fas fa-globe section-icon" aria-hidden="true"></i> Professional Service</h1>
+<h2 id="professional-service"><i class="fas fa-globe section-icon" aria-hidden="true"></i> Professional Service</h2>
 
-## Editorial Service
+### Editorial Service
 
-- **Oct. 2026–Present:** Editor, [*IEEE Transactions on Communications (TCOM)*](https://www.comsoc.org/publications/journals/ieee-tcom/ieee-transactions-communications-editorial-board).
-- **Sep. 2026–Present:** Associate Editor, [*IEEE Open Journal of the Communications Society (OJ-COMS)*](https://www.comsoc.org/publications/journals/ieee-ojcoms/ieee-open-journal-communications-society-editorial-board).
-- **Sep. 2026–Present:** Associate Editor, [*IEEE Wireless Communications Letters (WCL)*](https://www.comsoc.org/publications/journals/ieee-wcl/ieee-wireless-communications-letters-editorial-board).
+- Oct. 2026–Present
 
-## Conference Organization
+  **Editor**, [*IEEE Transactions on Communications (TCOM)*](https://www.comsoc.org/publications/journals/ieee-tcom/ieee-transactions-communications-editorial-board).
 
-### Workshop Chair
+- Sep. 2026–Present
 
-- 11th International Workshop on Reconfigurable Multi-Functional Intelligent and Holographic Surfaces for 6G, IEEE Wireless Communications and Networking Conference (WCNC), Panama City, Panama, 2027.
-- Workshop on Intelligent Surfaces and Analog Computing (ISAC), IEEE Global Communications Conference Workshops (GLOBECOM Workshops), Macau S.A.R., China, 2026.
-- W8 Workshop on Reconfigurable Multi-Functional Intelligent and Holographic Surfaces for 6G, IEEE Vehicular Technology Conference (VTC2026-Fall), Boston, MA, USA, 2026.
-- WS-10 Workshop on Building Trust in 6G: Architectures, Algorithms, and Testbeds, IEEE International Conference on Communications (ICC), Glasgow, Scotland, UK, 2026.
+  **Associate Editor**, [*IEEE Open Journal of the Communications Society (OJ-COMS)*](https://www.comsoc.org/publications/journals/ieee-ojcoms/ieee-open-journal-communications-society-editorial-board).
 
-### Special Session Chair
+- Sep. 2026–Present
+
+  **Associate Editor**, [*IEEE Wireless Communications Letters (WCL)*](https://www.comsoc.org/publications/journals/ieee-wcl/ieee-wireless-communications-letters-editorial-board).
+{: .dated-records role="list"}
+
+### Conference Organization
+
+#### Workshop Chair
+
+- **11th International Workshop on Reconfigurable Multi-Functional Intelligent and Holographic Surfaces for 6G**<br>
+  IEEE Wireless Communications and Networking Conference (WCNC), Panama City, Panama, 2027.
+- **Workshop on Intelligent Surfaces and Analog Computing (ISAC)**<br>
+  IEEE Global Communications Conference Workshops (GLOBECOM Workshops), Macau S.A.R., China, 2026.
+- **W8 Workshop on Reconfigurable Multi-Functional Intelligent and Holographic Surfaces for 6G**<br>
+  IEEE Vehicular Technology Conference (VTC2026-Fall), Boston, MA, USA, 2026.
+- **WS-10 Workshop on Building Trust in 6G: Architectures, Algorithms, and Testbeds**<br>
+  IEEE International Conference on Communications (ICC), Glasgow, Scotland, UK, 2026.
+{: .organization-records}
+
+#### Special Session Chair
 
 - IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP), Hyderabad, India, 2025.
 - IEEE Sensor Array and Multichannel Signal Processing Workshop (SAM), Corvallis, OR, USA, 2024.
+{: .organization-records}
 
-## Technical Program Committees
+### Technical Program Committees
 
-- IEEE Global Communications Conference (GLOBECOM): 2025, 2026.
-- IEEE International Conference on Communications (ICC): 2025, 2026, 2027.
-- IEEE Wireless Communications and Networking Conference (WCNC): 2024, 2025, 2026.
-- IEEE Vehicular Technology Conference (VTC): 2024-Fall, 2025-Spring, 2025-Fall, 2026-Spring.
-- IEEE International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC): 2023, 2024.
-- Joint European Conference on Networks and Communications & 6G Summit (EuCNC & 6G Summit): 2025, 2026.
-- IEEE International Conference on Computing, Networking and Communications (ICNC): 2025.
-- IEEE Conference on Integrated Sensing and Communications (ISAC): 2026.
-- IEEE International Symposium on Joint Communications & Sensing (JC&amp;S): 2024, 2025, 2026, 2027.
+- <span>IEEE Global Communications Conference (GLOBECOM)</span> <span>2025, 2026</span>
+- <span>IEEE International Conference on Communications (ICC)</span> <span>2025, 2026, 2027</span>
+- <span>IEEE Wireless Communications and Networking Conference (WCNC)</span> <span>2024, 2025, 2026</span>
+- <span>IEEE Vehicular Technology Conference (VTC)</span> <span>2024-Fall, 2025-Spring, 2025-Fall, 2026-Spring, 2027-Fall</span>
+- <span>IEEE International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC)</span> <span>2023, 2024</span>
+- <span>Joint European Conference on Networks and Communications &amp; 6G Summit (EuCNC &amp; 6G Summit)</span> <span>2025, 2026</span>
+- <span>IEEE International Conference on Computing, Networking and Communications (ICNC)</span> <span>2025</span>
+- <span>IEEE Conference on Integrated Sensing and Communications (ISAC)</span> <span>2026</span>
+- <span>IEEE International Symposium on Joint Communications &amp; Sensing (JC&amp;S)</span> <span>2024, 2025, 2026, 2027</span>
+{: .committee-records role="list"}
 
-<h1 id="talks-and-tutorials"><i class="fas fa-chalkboard-teacher section-icon" aria-hidden="true"></i> Tutorials &amp; Talks</h1>
+<h2 id="talks-and-tutorials"><i class="fas fa-chalkboard-teacher section-icon" aria-hidden="true"></i> Tutorials &amp; Talks</h2>
 
-## Tutorials
+### Tutorials
 
-- **Dec. 7, 2026:** “[Clutter-Aware Integrated Sensing and Communication: Models, Suppression, and Proactive Management](https://globecom2026.ieee-globecom.org/events/tut-14-clutter-aware-integrated-sensing-and-communication-models-suppression-and-proactive),” Tutorial TUT-14, IEEE Global Communications Conference (GLOBECOM), with A. Lee Swindlehurst and Ming Li.
-- **Aug. 7, 2026:** “[Advanced Communications and Signal Processing for Reconfigurable Wireless Systems](https://iccc2026.ieee-iccc.org/tutorials),” Tutorial TUT-09, IEEE/CIC International Conference on Communications in China (ICCC), with Shanpu Shen, Hongyu Li, and Pinjun Zheng.
+- Dec. 7, 2026
 
-## Invited Talks
+  [Clutter-Aware Integrated Sensing and Communication: Models, Suppression, and Proactive Management](https://globecom2026.ieee-globecom.org/events/tut-14-clutter-aware-integrated-sensing-and-communication-models-suppression-and-proactive)<br>
+  Tutorial TUT-14, IEEE Global Communications Conference (GLOBECOM), with A. Lee Swindlehurst and Ming Li.
 
-- **Jul. 16, 2026:** “[MIMO-OFDM ISAC: From Parameter Estimation to Waveform and Resource Allocation Design](https://signalprocessingsociety.org/events/sps-webinar-mimo-ofdm-isac-parameter-estimation-waveform-and-resource-allocation-design),” IEEE Signal Processing Society Webinar, with Zichao Xiao.
-- **Mar. 13, 2024:** “[Joint Waveform and Beamforming Design for RIS-Aided ISAC Systems](https://rc.signalprocessingsociety.org/education/webinars/spsweb24007),” IEEE Signal Processing Society Webinar. [[Video](https://drive.google.com/file/d/18s4gF51hxSQIrkyjua2B9HT15ZJNLcc2/view?usp=drive_link)] [[Slides](/RIS-ISAC.pdf)]
+- Aug. 7, 2026
 
-<h1 id="journal-reviewing" data-expand-details="journal-reviewing-list"><i class="fas fa-clipboard-check section-icon" aria-hidden="true"></i> Journal Reviewing</h1>
+  [Advanced Communications and Signal Processing for Reconfigurable Wireless Systems](https://iccc2026.ieee-iccc.org/tutorials)<br>
+  Tutorial TUT-09, IEEE/CIC International Conference on Communications in China (ICCC), with Shanpu Shen, Hongyu Li, and Pinjun Zheng.
+{: .dated-records role="list"}
+
+### Invited Talks
+
+- Jul. 16, 2026
+
+  [MIMO-OFDM ISAC: From Parameter Estimation to Waveform and Resource Allocation Design](https://signalprocessingsociety.org/events/sps-webinar-mimo-ofdm-isac-parameter-estimation-waveform-and-resource-allocation-design)<br>
+  IEEE Signal Processing Society Webinar, with Zichao Xiao.<br>
+  Related paper: “[A novel joint angle-range-velocity estimation method for MIMO-OFDM ISAC systems](https://ieeexplore.ieee.org/document/10634583),” *IEEE Trans. Signal Process.*, 2024.
+
+- Mar. 13, 2024
+
+  [Joint Waveform and Beamforming Design for RIS-Aided ISAC Systems](https://rc.signalprocessingsociety.org/education/webinars/spsweb24007)<br>
+  IEEE Signal Processing Society Webinar. [Video](https://drive.google.com/file/d/18s4gF51hxSQIrkyjua2B9HT15ZJNLcc2/view?usp=drive_link) · [Slides](/RIS-ISAC.pdf)
+{: .dated-records role="list"}
+
+<h2 id="journal-reviewing" data-expand-details="journal-reviewing-list"><i class="fas fa-clipboard-check section-icon" aria-hidden="true"></i> Journal Reviewing</h2>
 
 <details id="journal-reviewing-list" class="reviewing-panel">
   <summary>

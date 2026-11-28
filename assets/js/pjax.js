@@ -258,6 +258,25 @@ const initializePageNavigation = () => {
     checkCounts();
   }
 
+  // Swaps a time-limited announcement for its regular resource link,
+  // including when a pre-event build is still online after the tutorial.
+  let eventTimer;
+  function updateEventLinks() {
+    clearTimeout(eventTimer);
+    if (!container) return;
+    const now = Date.now();
+    let nextChange = Infinity;
+    container.querySelectorAll('[data-upcoming-until], [data-show-after]').forEach(link => {
+      const expiry = Date.parse(link.dataset.upcomingUntil || link.dataset.showAfter);
+      if (!Number.isFinite(expiry)) return;
+      link.hidden = link.hasAttribute('data-show-after') ? now < expiry : now >= expiry;
+      if (now < expiry) nextChange = Math.min(nextChange, expiry - now);
+    });
+    if (Number.isFinite(nextChange)) {
+      eventTimer = setTimeout(updateEventLinks, Math.min(nextChange, 2147483647));
+    }
+  }
+
   function bindCodeBadges() {
     if (!container) return;
     container.querySelectorAll('.pub-code-stars img').forEach(image => {
@@ -342,6 +361,7 @@ const initializePageNavigation = () => {
         if (addToHistory) history.pushState(null, '', url);
         updateTopnavHighlight();
         bindSubnav();
+        updateEventLinks();
         bindCodeBadges();
         rerunScripts();
         bindSiteStats(true);
@@ -433,6 +453,7 @@ const initializePageNavigation = () => {
   }
   updateTopnavHighlight();
   bindSubnav();
+  updateEventLinks();
   bindCodeBadges();
   bindSiteStats();
   updateScrollState();

@@ -21,10 +21,55 @@ My research interests include optimization and signal processing for wireless co
   <span class="research-tag">Optimization</span>
 </div>
 
+{% assign tutorial_url = "https://globecom2026.ieee-globecom.org/events/tut-14-clutter-aware-integrated-sensing-and-communication-models-suppression-and-proactive" %}
+{% assign tutorial_end = "2026-12-07T17:00:00+08:00" %}
+{% assign end_epoch = tutorial_end | date: "%s" | plus: 0 %}
+{% assign build_epoch = site.time | date: "%s" | plus: 0 %}
+
+## <i class="fas fa-book-open section-icon" aria-hidden="true"></i> Selected Research {#selected-research}
+
+<div class="research-highlights" id="selected-code-repositories">
+  <article>
+    <h3>Clutter-aware ISAC</h3>
+    {% if build_epoch < end_epoch %}
+    <a class="tutorial-notice" data-upcoming-until="{{ tutorial_end }}" href="{{ tutorial_url }}"><i class="fas fa-calendar-alt" aria-hidden="true"></i> <span><strong>Upcoming tutorial</strong> · IEEE GLOBECOM · <time datetime="2026-12-07T14:00:00+08:00">Dec.&nbsp;7</time> · Macau&nbsp;<span aria-hidden="true">→</span></span></a>
+    {% endif %}
+    <p>How do unwanted echoes affect sensing in a communications network? Our review compares clutter models and suppression methods, with MATLAB examples for testing how they work.</p>
+    <div class="research-links">
+      <a href="https://ieeexplore.ieee.org/document/11456914/">Proceedings of the IEEE paper</a>
+      {% include publication-code.html repo="RangLiu0706/Clutter-Aware-ISAC-Tutorial" stars=false %}
+      <a href="{{ tutorial_url }}"{% if build_epoch < end_epoch %} data-show-after="{{ tutorial_end }}" hidden{% endif %}>GLOBECOM tutorial</a>
+    </div>
+  </article>
+  <article>
+    <h3>Multi-domain ISAC optimization</h3>
+    <p>What changes when antennas, baseband processing, and network resources are designed together? The simulations reproduce the sensing and communications trade-offs in Figure 5 of our paper.</p>
+    <div class="research-links">
+      <a href="https://ieeexplore.ieee.org/document/11347588/">IEEE Wireless Communications paper</a>
+      {% include publication-code.html repo="RangLiu0706/Multi-Domain-Optimization-for-ISAC" stars=false %}
+    </div>
+  </article>
+  <article>
+    <h3>MIMO-OFDM sensing</h3>
+    <p>How can a receiver estimate a target’s angle, range, and velocity from the same OFDM signal used for communication? Our paper develops a joint estimator, and the webinar connects that work to waveform design and resource allocation.</p>
+    <div class="research-links">
+      <a href="https://ieeexplore.ieee.org/document/10634583">IEEE Transactions on Signal Processing paper</a>
+      {% include publication-code.html repo="RangLiu0706/Parameter-Estimation-MIMO-OFDM-ISAC" stars=false %}
+      <a href="https://signalprocessingsociety.org/events/sps-webinar-mimo-ofdm-isac-parameter-estimation-waveform-and-resource-allocation-design">IEEE SPS webinar</a>
+    </div>
+  </article>
+</div>
+
+[All publications]({{ '/publications/' | relative_url }}){:target="_self"} · [All GitHub repositories](https://github.com/RangLiu0706?tab=repositories)
+
 <h2 id="-news"><i class="fas fa-newspaper section-icon" aria-hidden="true"></i> News</h2>
 
 <div class="news-section">
   <ul class="news-timeline">
+    <li>
+      <span class="news-date">Nov. 2026</span>
+      <span class="news-text">Presented two papers at <a href="https://isac2026.isac-ieee.org/sites/default/files/downloads/2026-11/isac-2026_programme_v20261112.pdf">IEEE ISAC 2026</a> in Lisbon, Portugal: one on multiuser MIMO-AFDM beamforming and one on diffusion-based clutter suppression.</span>
+    </li>
     <li>
       <span class="news-date">Oct. 2026</span>
       <span class="news-text">Appointed Editor of <a href="https://www.comsoc.org/publications/journals/ieee-tcom/ieee-transactions-communications-editorial-board">IEEE Transactions on Communications</a>.</span>
@@ -41,14 +86,14 @@ My research interests include optimization and signal processing for wireless co
       <span class="news-date">Sep. 2026</span>
       <span class="news-text">Received the <a href="/profile/#honors-awards" target="_self">2025 Liaoning Provincial Outstanding Doctoral Dissertation Award</a>.</span>
     </li>
-    <li>
-      <span class="news-date">Sep. 2026</span>
-      <span class="news-text">Appointed Associate Editor of <a href="https://www.comsoc.org/publications/journals/ieee-ojcoms/ieee-open-journal-communications-society-editorial-board">IEEE Open Journal of the Communications Society</a> and <a href="https://www.comsoc.org/publications/journals/ieee-wcl/ieee-wireless-communications-letters-editorial-board">IEEE Wireless Communications Letters</a>.</span>
-    </li>
   </ul>
   <details class="news-archive">
     <summary class="news-toggle-btn"><i class="fas fa-chevron-down news-toggle-icon" aria-hidden="true"></i> <span class="news-label-collapsed">View Earlier News</span><span class="news-label-expanded">Hide Earlier News</span></summary>
     <ul class="news-timeline news-timeline-archive">
+      <li>
+        <span class="news-date">Sep. 2026</span>
+        <span class="news-text">Appointed Associate Editor of <a href="https://www.comsoc.org/publications/journals/ieee-ojcoms/ieee-open-journal-communications-society-editorial-board">IEEE Open Journal of the Communications Society</a> and <a href="https://www.comsoc.org/publications/journals/ieee-wcl/ieee-wireless-communications-letters-editorial-board">IEEE Wireless Communications Letters</a>.</span>
+      </li>
       <li>
         <span class="news-date">Apr. 2026</span>
         <span class="news-text">Started as a Humboldt Postdoctoral Research Fellow at Friedrich-Alexander University Erlangen-Nürnberg (FAU).</span>
@@ -83,76 +128,6 @@ My research interests include optimization and signal processing for wireless co
       </li>
     </ul>
   </details>
-</div>
-
-## <i class="fas fa-code section-icon" aria-hidden="true"></i> Selected Code Repositories {#selected-code-repositories}
-
-<div class="repo-grid">
-
-  <a class="repo-card" href="https://github.com/RangLiu0706/SNR-CRB-constrained-beamforming-for-RIS-ISAC" target="_blank" rel="noopener noreferrer">
-    <div class="repo-header">
-      <span class="repo-name">RIS-ISAC Beamforming</span>
-      {% include publication-code.html repo="RangLiu0706/SNR-CRB-constrained-beamforming-for-RIS-ISAC" link=false %}
-    </div>
-    <p class="repo-desc">SNR/CRB-constrained joint beamforming and reflection designs for RIS-ISAC systems (IEEE TWC 2024)</p>
-  </a>
-
-  <a class="repo-card" href="https://github.com/RangLiu0706/waveform-design-for-RIS-ISAC" target="_blank" rel="noopener noreferrer">
-    <div class="repo-header">
-      <span class="repo-name">RIS-ISAC Waveform Design</span>
-      {% include publication-code.html repo="RangLiu0706/waveform-design-for-RIS-ISAC" link=false %}
-    </div>
-    <p class="repo-desc">Joint transmit waveform and passive beamforming for RIS-aided DFRC systems (IEEE JSTSP 2022)</p>
-  </a>
-
-  <a class="repo-card" href="https://github.com/RangLiu0706/RIS_ISAC_magazine" target="_blank" rel="noopener noreferrer">
-    <div class="repo-header">
-      <span class="repo-name">RIS-ISAC Opportunities</span>
-      {% include publication-code.html repo="RangLiu0706/RIS_ISAC_magazine" link=false %}
-    </div>
-    <p class="repo-desc">Integrated sensing and communication with RIS: opportunities and directions (IEEE WCM 2023)</p>
-  </a>
-
-  <a class="repo-card" href="https://github.com/RangLiu0706/waveform-designs-for-STAP-SLP-based-MIMO-ISAC" target="_blank" rel="noopener noreferrer">
-    <div class="repo-header">
-      <span class="repo-name">STAP-SLP Waveform Design</span>
-      {% include publication-code.html repo="RangLiu0706/waveform-designs-for-STAP-SLP-based-MIMO-ISAC" link=false %}
-    </div>
-    <p class="repo-desc">Joint waveform and filter designs for STAP-SLP-based MIMO-DFRC systems (IEEE JSAC 2022)</p>
-  </a>
-
-  <a class="repo-card" href="https://github.com/RangLiu0706/RIS-enhanced-SLP-for-MU-MISO" target="_blank" rel="noopener noreferrer">
-    <div class="repo-header">
-      <span class="repo-name">RIS-Enhanced Precoding</span>
-      {% include publication-code.html repo="RangLiu0706/RIS-enhanced-SLP-for-MU-MISO" link=false %}
-    </div>
-    <p class="repo-desc">Joint symbol-level precoding and reflecting designs for IRS-enhanced MU-MISO (IEEE TWC 2021)</p>
-  </a>
-
-  <a class="repo-card" href="https://github.com/RangLiu0706/RIS-based-passive-information-transmission" target="_blank" rel="noopener noreferrer">
-    <div class="repo-header">
-      <span class="repo-name">RIS-Based Passive Transmission</span>
-      {% include publication-code.html repo="RangLiu0706/RIS-based-passive-information-transmission" link=false %}
-    </div>
-    <p class="repo-desc">IRS-based passive information transmission via symbol-level precoding (IEEE TVT 2021)</p>
-  </a>
-
-  <a class="repo-card" href="https://github.com/RangLiu0706/Clutter-Aware-ISAC-Tutorial" target="_blank" rel="noopener noreferrer">
-    <div class="repo-header">
-      <span class="repo-name">Clutter-Aware ISAC</span>
-      {% include publication-code.html repo="RangLiu0706/Clutter-Aware-ISAC-Tutorial" link=false %}
-    </div>
-    <p class="repo-desc">Clutter-aware ISAC: models, methods, and future directions (Proc. IEEE, 2026)</p>
-  </a>
-
-  <a class="repo-card" href="https://github.com/RangLiu0706/Multi-Domain-Optimization-for-ISAC" target="_blank" rel="noopener noreferrer">
-    <div class="repo-header">
-      <span class="repo-name">Multi-Domain ISAC Optimization</span>
-      {% include publication-code.html repo="RangLiu0706/Multi-Domain-Optimization-for-ISAC" link=false %}
-    </div>
-    <p class="repo-desc">Multi-domain optimization framework for ISAC (IEEE WCM, 2026)</p>
-  </a>
-
 </div>
 
 <div class="site-stats" hidden>

@@ -150,12 +150,35 @@
   }
 }
 
+#site-nav button {
+  min-width: 44px;
+  min-height: 44px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: 1px solid #d7e1ef;
+  border-radius: 6px;
+  color: $link-color;
+  background: #f4f7fb;
+
+  &:hover, &[aria-expanded="true"] { background: #e8eef7; }
+  .navicon, .navicon::before, .navicon::after {
+    width: 20px;
+    height: 2px;
+    border-radius: 2px;
+    background: currentColor;
+  }
+  .navicon::before { top: -6px; }
+  .navicon::after { bottom: -6px; }
+  &.close .navicon { background: transparent; }
+  &.close .navicon::before, &.close .navicon::after { top: 0; }
+}
+
 .masthead__menu-item a:focus-visible,
 #site-nav button:focus-visible,
 .subnav a:focus-visible,
 #copy-email-btn:focus-visible,
 .news-toggle-btn:focus-visible,
-.repo-card:focus-visible,
+.research-links a:focus-visible,
 .back-to-top:focus-visible {
   outline: 3px solid rgba($link-color, 0.7);
   outline-offset: 3px;
@@ -186,12 +209,23 @@
 
   #about-me,
   #\-news,
-  #selected-code-repositories {
+  #selected-research {
     font-size: 1.5rem;
   }
 
   > :first-child {
     margin-top: 0;
+  }
+
+  .interior-title {
+    margin: 0 0 0.55rem;
+    padding: 0;
+    border: 0;
+    color: $darker-gray;
+    font-size: 1.65rem;
+    @include breakpoint($large) { font-size: 2.05rem; }
+    line-height: 1.15;
+    letter-spacing: -0.025em;
   }
 }
 
@@ -360,6 +394,15 @@
 
 .page__content .subnav a {
   text-decoration: none;
+  &:focus-visible { outline-offset: -3px; }
+}
+
+@media (max-width: 48em), (pointer: coarse) {
+  .subnav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
 }
 
 /* --- Sidebar Copy Email button --- */
@@ -554,83 +597,47 @@
 }
 
 
-/* ══════════════════════════════════════════
-   Homepage: Code Repository Cards
-   ══════════════════════════════════════════ */
-.repo-grid {
+/* Homepage: selected research */
+.research-highlights {
   display: grid;
-  grid-template-columns: 1fr;
-  gap: 1rem;
-  margin: 1em 0 1.5em;
+  gap: 0.75rem;
 
-  @include breakpoint($x-large) {
-    grid-template-columns: 1fr 1fr;
+  article {
+    border: 1px solid $border-color;
+    border-radius: 8px;
+    padding: 1rem 1.125rem;
+    min-width: 0;
   }
 }
 
-.repo-card {
-  display: block;
-  border: 1px solid #e0e0e0;
-  border-radius: 8px;
-  padding: 1.125rem;
-  transition: box-shadow 0.2s, border-color 0.2s;
-
-  &:hover,
-  &:focus-visible {
-    border-color: #bbb;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
-  }
-}
-
-.page__content a.repo-card {
-  color: inherit;
-  text-decoration: none;
-
-  &:hover,
-  &:focus-visible {
+.page__content .research-highlights {
+  h3 { margin: 0; }
+  p { margin: 0.4rem 0 0.6rem; }
+  .tutorial-notice {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 0.4em;
+    max-width: 100%;
+    margin-top: 0.45rem;
+    padding: 0.25rem 0.55rem;
+    border-radius: 5px;
+    background: #edf3fa;
+    color: $link-color;
+    font-size: 0.875rem;
+    line-height: 1.45;
     text-decoration: none;
-
-    .repo-name { text-decoration: underline; }
-    .pub-code { background: #bbf7d0; }
-    img { box-shadow: none; }
+    &:hover, &:focus-visible { text-decoration: underline; }
   }
+  [hidden] { display: none; }
 }
 
-.repo-header {
+.research-links {
   display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
+  align-items: center;
   flex-wrap: wrap;
-  gap: 0.5em;
-
-  .pub-code {
-    flex: 0 0 auto;
-    margin-left: 0;
-  }
-}
-
-.repo-name {
-  flex: 1 1 12rem;
-  font-weight: 600;
-  font-size: 1rem;
-  line-height: 1.4;
-  color: $link-color;
-  overflow-wrap: anywhere;
-}
-
-.page__content .repo-desc {
+  gap: 0.4rem 1rem;
   font-size: 0.875rem;
-  color: #666;
-  margin: 0.625rem 0 0;
-  line-height: 1.6;
-}
-
-.page__content .repo-name {
-  text-decoration: none;
-
-  &:hover {
-    text-decoration: underline;
-  }
+  .pub-code { margin: 0; }
 }
 
 .site-stats {
@@ -671,7 +678,6 @@
 @media (prefers-reduced-motion: reduce) {
   .greedy-nav .visible-links a::before,
   .news-toggle-icon,
-  .repo-card,
   .subnav a {
     transition: none;
   }
@@ -750,3 +756,6 @@
   background: #e2e8f0;
   color: #334155;
 }
+
+@import "publications-layout";
+@import "profile-service-layout";

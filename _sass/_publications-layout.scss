@@ -1,0 +1,48 @@
+/* Keep citation numbering native so selection, copying, and assistive
+   technology see the same bibliography as a sighted reader. */
+.page__content .bibliography {
+  > h2 {
+    margin: 2.25rem 0 0.6rem;
+    padding-bottom: 0.45rem;
+    border-bottom: 1px solid $border-color;
+  }
+
+  > .publication-note {
+    margin: 0.4rem 0 0;
+    font-size: 0.875rem;
+    color: $dark-gray;
+  }
+
+  > :first-child + h2 { margin-top: 1.25rem; }
+  > h2 + h3 { margin-top: 0.85rem; }
+  > h3 { margin-bottom: 0.35rem; }
+
+  > ol,
+  > ul {
+    max-width: 86ch;
+    padding-inline-start: 1.9em;
+    margin: 0;
+
+    > li {
+      margin: 0;
+      padding: 0.6rem 0 0.6rem 0.22em;
+      line-height: 1.6;
+      overflow-wrap: anywhere;
+    }
+
+    > li + li { border-top: 1px solid $border-color; }
+    > li::marker {
+      color: $dark-gray;
+      font-size: 0.875em;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+    }
+
+    p { margin: 0; }
+    a:not(.pub-badge) { text-underline-offset: 0.13em; }
+  }
+
+  @media print {
+    li { break-inside: avoid; }
+  }
+}

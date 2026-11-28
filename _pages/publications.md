@@ -5,6 +5,8 @@ permalink: /publications/
 sidebar: true
 ---
 
+<h1 class="interior-title">Publications</h1>
+
 <nav class="subnav" aria-label="Publication categories">
   <ul>
     <li><a href="#preprints"><i class="fas fa-edit nav-icon" aria-hidden="true"></i> Preprints</a></li>
@@ -15,24 +17,30 @@ sidebar: true
   </ul>
 </nav>
 
-\* Corresponding author.
+<div class="bibliography" markdown="1">
 
-# <i class="fas fa-edit section-icon" aria-hidden="true"></i> Preprints {#preprints}
+\* Corresponding author.
+{: .publication-note}
+
+## <i class="fas fa-edit section-icon" aria-hidden="true"></i> Preprints {#preprints}
+
+1. S. Zhang, **Rang Liu**, Q. Liu, and M. Li, "[Cooperative OFDM-ISAC networks: Performance analysis and resource allocation](https://arxiv.org/abs/2604.26552)," *arXiv preprint arXiv:2604.26552*, Apr. 2026.
 
 1. **Rang Liu**, M. Li, and A. L. Swindlehurst, "[Extended target sensing in MIMO-OFDM ISAC systems: Modeling, optimization and estimation](https://arxiv.org/abs/2603.13580)," *arXiv preprint arXiv:2603.13580*, Mar. 2026, submitted.
 
-# <i class="fas fa-book section-icon" aria-hidden="true"></i> Book Chapters {#book-chapters}
+## <i class="fas fa-book section-icon" aria-hidden="true"></i> Book Chapters {#book-chapters}
 
 - **Rang Liu**, M. Li, X. Meng, F. Liu, and A. L. Swindlehurst, "[Integrated Sensing and Communications with RISs](https://doi.org/10.1007/978-981-95-1814-2_21)," in *Reconfigurable Intelligent Surfaces for Wireless Communications: Modeling, Architectures, and Applications*, Singapore: Springer, pp. 609–637, Jun. 2026. [[Springer](https://link.springer.com/chapter/10.1007/978-981-95-1814-2_21)]
 
 - M. Li, **Rang Liu**, H. Luo, and Q. Liu, "[Reconfigurable Intelligent Surface Empowered Integrated Sensing and Communications: Principle, Modeling, and Optimization](https://doi.org/10.1016/B978-0-44-322143-9.00010-2)," in [*Integrated Sensing and Communications for Future Wireless Networks: Principles, Advances and Key Enabling Technologies*](https://shop.elsevier.com/books/integrated-sensing-and-communications-for-future-wireless-networks/kaushik/978-0-443-22143-9), edited by A. Kaushik, Amsterdam, The Netherlands: Elsevier, ch. 3, pp. 71–93, Nov. 2024. [[ScienceDirect](https://www.sciencedirect.com/science/article/pii/B9780443221439000102)]
 
-# <i class="fas fa-file-alt section-icon" aria-hidden="true"></i> Journals (Lead)  {#journal-lead}
-## First-author papers
+## <i class="fas fa-file-alt section-icon" aria-hidden="true"></i> Journals (Lead) {#journal-lead}
+
+### First-author papers
+
+1. **Rang Liu**\*, M. Li, M. Zafari, B. Ottersten, and A. L. Swindlehurst, "[Multi-domain optimization framework for ISAC: From electromagnetic shaping to network cooperation](https://ieeexplore.ieee.org/document/11347588/)," *IEEE Wireless Commun.*, vol. 33, no. 5, pp. 220–229, Oct. 2026. {% include publication-code.html repo="RangLiu0706/Multi-Domain-Optimization-for-ISAC" %}
 
 1. **Rang Liu**, P. Li, M. Li, and A. L. Swindlehurst\*, "[Clutter-aware integrated sensing and communication: Models, methods, and future directions](https://ieeexplore.ieee.org/document/11456914/)," *Proceedings of the IEEE*, vol. 114, no. 1, pp. 52–92, Jan. 2026. {% include publication-code.html repo="RangLiu0706/Clutter-Aware-ISAC-Tutorial" %}
-
-1. **Rang Liu**\*, M. Li, M. Zafari, B. Ottersten, and A. L. Swindlehurst, "[Multi-domain optimization framework for ISAC: From electromagnetic shaping to network cooperation](https://ieeexplore.ieee.org/document/11347588/)," *IEEE Wireless Commun.*, early access, pp. 1–10, Jan. 2026. {% include publication-code.html repo="RangLiu0706/Multi-Domain-Optimization-for-ISAC" %}
 
 1. **Rang Liu**\*, M. Li, and A. L. Swindlehurst, "[Joint array partitioning and beamforming designs in ISAC systems: A Bayesian CRB perspective](https://ieeexplore.ieee.org/document/11159118/)," *IEEE J. Sel. Areas Commun. (JSAC)*, vol. 44, pp. 150–164, Jan. 2026.
 
@@ -60,7 +68,7 @@ sidebar: true
 
 1. **Rang Liu**, H. Li, and M. Li\*, "[Symbol-level hybrid precoding in mmWave multiuser MISO systems](https://ieeexplore.ieee.org/document/8756035)," *IEEE Commun. Lett.*, vol. 23, no. 9, pp. 1636–1639, Sep. 2019.
 
-## Corresponding-author papers
+### Corresponding-author papers
 
 1. Y. Sun, **Rang Liu**\*, M. Li, and Q. Liu, "[1-bit DAC/ADC transceiver designs for efficient MIMO-ISAC systems](https://ieeexplore.ieee.org/document/11389915/)," *IEEE Trans. Commun.*, vol. 74, pp. 4694–4709, Feb. 2026.
 
@@ -80,9 +88,9 @@ sidebar: true
 
 1. Z. Xiao, **Rang Liu**\*, M. Li, Y. Liu, and Q. Liu, "[Low-complexity designs of symbol-level precoding for MU-MISO systems](https://ieeexplore.ieee.org/document/9770790)," *IEEE Trans. Commun.*, vol. 70, no. 7, pp. 4624–4639, Jul. 2022.
 
-# <i class="fas fa-users section-icon" aria-hidden="true"></i> Journals (Co-author)  {#journal-coauthor}
+## <i class="fas fa-users section-icon" aria-hidden="true"></i> Journals (Co-author) {#journal-coauthor}
 
-1. M. Liu, M. Li, **Rang Liu**, Q. Liu, and A. L. Swindlehurst, "[Clutter suppression in ISAC systems with compound reconfigurable antenna arrays](https://arxiv.org/abs/2508.16055)," *IEEE Trans. Wireless Commun.*, to appear.
+1. M. Liu, M. Li, **Rang Liu**, Q. Liu, and A. L. Swindlehurst, "[Clutter suppression in ISAC systems with compound reconfigurable antenna arrays](https://ieeexplore.ieee.org/document/11705430/)," *IEEE Trans. Wireless Commun.*, vol. 25, pp. 24160–24175, 2026. [[arXiv](https://arxiv.org/abs/2508.16055)]
 
 1. M. Liu, M. Li, **Rang Liu**, and Q. Liu, "[Tri-timescale beamforming design for tri-hybrid architectures with reconfigurable antennas](https://ieeexplore.ieee.org/document/11664227)," *IEEE Trans. Wireless Commun.*, vol. 25, pp. 22195–22210, Aug. 2026.
 
@@ -149,13 +157,14 @@ sidebar: true
 
 1. Y. Ma, **Rang Liu**, M. Li\*, and Q. Liu, "[Passive information transmission in intelligent reflecting surface aided MISO systems](https://ieeexplore.ieee.org/document/9154740)," *IEEE Commun. Lett.*, vol. 24, no. 12, pp. 2951–2955, Dec. 2020.
 
-# <i class="fas fa-microphone section-icon" aria-hidden="true"></i> Conferences  {#conferences}
+## <i class="fas fa-microphone section-icon" aria-hidden="true"></i> Conferences {#conferences}
 
 *Presenter indicates papers presented by Rang Liu.*
+{: .publication-note}
 
-## First-author papers
+### First-author papers
 
-1. **Rang Liu**, M. Li, A. L. Swindlehurst, N. Franchi, and R. Schober, "[Multiuser MIMO-AFDM beamforming for ISAC in doubly dispersive channels](https://arxiv.org/abs/2607.05119)," in *Proc. IEEE 1st Annu. Integr. Sens. Commun. Conf. (ISAC)*, Lisbon, Portugal, Nov. 2026, accepted.
+1. **Rang Liu**, M. Li, A. L. Swindlehurst, N. Franchi, and R. Schober, "[Multiuser MIMO-AFDM beamforming for ISAC in doubly dispersive channels](https://arxiv.org/abs/2607.05119)," in *Proc. IEEE 1st Annu. Integr. Sens. Commun. Conf. (ISAC)*, Lisbon, Portugal, Nov. 16, 2026. <span class="pub-badge pub-presenter" title="Presented by Rang Liu"><i class="fas fa-microphone" aria-hidden="true"></i> Presenter</span>
 
 1. **Rang Liu**, A. L. Swindlehurst, and M. Li, "[CRB optimization using a parametric scattering model for extended targets in ISAC systems](https://ieeexplore.ieee.org/document/11031847/)," in *Proc. IEEE Int. Radar Conf.*, Atlanta, GA, USA, pp. 1–6, May 2025. <span class="pub-badge pub-presenter" title="Presented by Rang Liu"><i class="fas fa-microphone" aria-hidden="true"></i> Presenter</span>
 
@@ -181,29 +190,33 @@ in *Proc. Asilomar Conf. on Signals Systems and Computers*, Pacific Grove, CA, U
 
 1. **Rang Liu**, H. Li, Y. Guo, M. Li, and Q. Liu, "[Hybrid beamformer design with low-resolution phase shifters in MU-MISO SWIPT systems](https://ieeexplore.ieee.org/document/8555694/)," in *Proc. Int. Conf. Wireless Commun. Signal Process. (WCSP)*, Hangzhou, China, pp. 1–6, Oct. 2018. <span class="pub-badge pub-presenter" title="Presented by Rang Liu"><i class="fas fa-microphone" aria-hidden="true"></i> Presenter</span>
 
-## Co-author papers
+### Co-author papers
 
-1. P. Li, **Rang Liu**, Q. Liu, and M. Li, "[Delay-Doppler sensing performance analysis for MIMO-OFDM ISAC systems](https://arxiv.org/abs/2609.00559)," in *Proc. IEEE Global Commun. Conf. (GLOBECOM)*, Macau S.A.R., China, Dec. 2026.
+1. P. Li, **Rang Liu**, Q. Liu, and M. Li, "[Delay-Doppler sensing performance analysis for MIMO-OFDM ISAC systems](https://arxiv.org/abs/2609.00559)," in *Proc. IEEE Global Commun. Conf. (GLOBECOM)*, Macau S.A.R., China, Dec. 2026, accepted.
 
-1. P. Jiang, **Rang Liu**, Q. Liu, and M. Li, "AP-specific probing and CRB-aware precoding for multi-bistatic cell-free OFDM-ISAC," in *Proc. IEEE Global Commun. Conf. (GLOBECOM)*, Macau S.A.R., China, Dec. 2026.
+1. P. Jiang, **Rang Liu**, Q. Liu, and M. Li, "AP-specific probing and CRB-aware precoding for multi-bistatic cell-free OFDM-ISAC," in *Proc. IEEE Global Commun. Conf. (GLOBECOM)*, Macau S.A.R., China, Dec. 2026, accepted.
 
 1. J. Bai, P. Jiang, **Rang Liu**, Q. Liu, W. Wang, and M. Li, "GNN-based distortion-aware beamforming for cell-free massive MIMO with nonlinear PAs," in *Proc. IEEE GLOBECOM Workshops (GC Wkshps)*, Macau S.A.R., China, Dec. 2026, accepted.
 
 1. S. Zhang, **Rang Liu**, Q. Liu, and M. Li, "Sensing-oriented time-frequency resource allocation for cooperative OFDM-ISAC networks," in *Proc. IEEE GLOBECOM Workshops (GC Wkshps)*, Macau S.A.R., China, Dec. 2026, accepted.
 
-1. A. Navi, **Rang Liu**, and R. Schober, "Expected ambiguity function-based waveform optimization for near-field MIMO ISAC," in *Proc. IEEE 1st Annu. Integr. Sens. Commun. Conf. (ISAC)*, Lisbon, Portugal, Nov. 2026, accepted.
+1. Y. Hu, **Rang Liu**, P. Jiang, M. Li, and A. L. Swindlehurst, "Conditional diffusion for angle-range-Doppler clutter suppression in MIMO-OFDM ISAC," in *Proc. IEEE 1st Annu. Integr. Sens. Commun. Conf. (ISAC)*, Lisbon, Portugal, Nov. 18, 2026. <span class="pub-badge pub-presenter" title="Presented by Rang Liu"><i class="fas fa-microphone" aria-hidden="true"></i> Presenter</span>
 
-1. J. Hu, M. Liu, **Rang Liu**, Q. Liu, and M. Li, "[Joint EM-BB beamforming design for ISAC systems with reconfigurable antenna arrays](https://arxiv.org/abs/2610.08461)," in *Proc. IEEE 1st Annu. Integr. Sens. Commun. Conf. (ISAC)*, Lisbon, Portugal, Nov. 2026, accepted.
+1. A. Navi, **Rang Liu**, and R. Schober, "Expected ambiguity function-based waveform optimization for near-field MIMO ISAC," in *Proc. IEEE 1st Annu. Integr. Sens. Commun. Conf. (ISAC)*, Lisbon, Portugal, Nov. 17, 2026.
 
-1. Y. Hu, **Rang Liu**, P. Jiang, M. Li, and A. L. Swindlehurst, "Conditional diffusion for angle-range-Doppler clutter suppression in MIMO-OFDM ISAC," in *Proc. IEEE 1st Annu. Integr. Sens. Commun. Conf. (ISAC)*, Lisbon, Portugal, Nov. 2026, accepted.
+1. J. Hu, M. Liu, **Rang Liu**, Q. Liu, and M. Li, "[Joint EM-BB beamforming design for ISAC systems with reconfigurable antenna arrays](https://arxiv.org/abs/2610.08461)," in *Proc. IEEE 1st Annu. Integr. Sens. Commun. Conf. (ISAC)*, Lisbon, Portugal, Nov. 16, 2026.
+
+1. M. Zafari, **Rang Liu**, and A. L. Swindlehurst, "CORDIS-Track: Tracking-aware coordinated resource allocation for distributed cell-free ISAC," in *Proc. Asilomar Conf. on Signals, Systems, and Computers*, Pacific Grove, CA, USA, Oct. 27, 2026. [[Program](https://cmsworkshops.com/Asilomar2026/view_paper.php?PaperNum=1293)]
+
+1. M. B. Memon, **Rang Liu**, and A. L. Swindlehurst, "Proactive clutter mapping for ISAC systems," in *Proc. Asilomar Conf. on Signals, Systems, and Computers*, Pacific Grove, CA, USA, Oct. 26, 2026. [[Program](https://cmsworkshops.com/Asilomar2026/view_paper.php?PaperNum=1383)]
 
 1. P. Ma, M. Liu, **Rang Liu**, M. Li, and A. L. Swindlehurst, "[Mutual-coupling-aware electromagnetic and signal processing co-design for pixel antenna arrays](https://arxiv.org/abs/2610.08550)," in *Proc. International Workshop on Smart Antennas (WSA)*, Barcelona, Spain, Oct. 2026. <span class="pub-badge pub-presenter" title="Presented by Rang Liu"><i class="fas fa-microphone" aria-hidden="true"></i> Presenter</span>
 
-1. M. Liu, M. Li, **Rang Liu**, and Q. Liu, "[CRA-enabled secure ISAC systems with joint EM-BB precoding](https://ieeexplore.ieee.org/document/11586475)," in *Proc. IEEE Int. Conf. Commun. Workshops (ICC Workshops)*, Glasgow, UK, May 2026. <span class="pub-badge pub-presenter" title="Presented by Rang Liu"><i class="fas fa-microphone" aria-hidden="true"></i> Presenter</span>
+1. M. Liu, M. Li, **Rang Liu**, and Q. Liu, "[CRA-enabled secure ISAC systems with joint EM-BB precoding](https://ieeexplore.ieee.org/document/11586475)," in *Proc. IEEE Int. Conf. Commun. Workshops (ICC Workshops)*, Glasgow, UK, pp. 1–6, May 2026. <span class="pub-badge pub-presenter" title="Presented by Rang Liu"><i class="fas fa-microphone" aria-hidden="true"></i> Presenter</span>
 
-1. H. Liu, P. Li, **Rang Liu**, Q. Liu, and M. Li, "[Dynamic dictionary-based OMP for super-resolution sensing in OFDM-ISAC systems](https://ieeexplore.ieee.org/document/11555567)," in *Proc. IEEE Wireless Commun. Netw. Conf. (WCNC)*, Kuala Lumpur, Malaysia, Apr. 2026.
+1. H. Liu, P. Li, **Rang Liu**, Q. Liu, and M. Li, "[Dynamic dictionary-based OMP for super-resolution sensing in OFDM-ISAC systems](https://ieeexplore.ieee.org/document/11555567)," in *Proc. IEEE Wireless Commun. Netw. Conf. (WCNC)*, Kuala Lumpur, Malaysia, pp. 1–6, Apr. 2026.
 
-1. X. Lv, **Rang Liu**, Y. Chen, Q. Liu, and M. Li, "[Message passing based parameter estimation in cooperative MIMO-OFDM ISAC systems](https://ieeexplore.ieee.org/document/11555486)," in *Proc. IEEE Wireless Commun. Netw. Conf. (WCNC)*, Kuala Lumpur, Malaysia, Apr. 2026.
+1. X. Lv, **Rang Liu**, Y. Chen, Q. Liu, and M. Li, "[Message passing based parameter estimation in cooperative MIMO-OFDM ISAC systems](https://ieeexplore.ieee.org/document/11555486)," in *Proc. IEEE Wireless Commun. Netw. Conf. (WCNC)*, Kuala Lumpur, Malaysia, pp. 1–6, Apr. 2026. [[arXiv](https://arxiv.org/abs/2602.07365)]
 
 1. X. Lv, **Rang Liu**, Q. Liu, and M. Li, "[Target detection in OFDM-ISAC systems: A multipath exploitation approach](https://ieeexplore.ieee.org/document/11432226/)," in *Proc. IEEE Global Commun. Conf. (GLOBECOM)*, Taipei, Taiwan, pp. 2601–2606, Dec. 2025.
 
@@ -259,7 +272,7 @@ in *Proc. Asilomar Conf. on Signals Systems and Computers*, Pacific Grove, CA, U
 
 1. J. Chu, **Rang Liu**, Y. Liu, M. Li, and Q. Liu, "[AN-aided secure beamforming design for dual-functional radar-communication systems](https://ieeexplore.ieee.org/document/9538912/)," in *Proc. IEEE/CIC Int. Conf. Commun. China (ICCC Workshops)*, Xiamen, China, pp. 54–59, Jul. 2021. <span class="pub-badge pub-presenter" title="Presented by Rang Liu"><i class="fas fa-microphone" aria-hidden="true"></i> Presenter</span>
 
-1. S. Liu, P. Ni, **Rang Liu**, Y. Liu, M. Li, and Q. Liu, "[BS-RIS-user association and beamforming designs for RIS-aided cellular networks](https://ieeexplore.ieee.org/document/9580193)," in *Proc. IEEE/CIC Int. Conf. Commun. China (ICCC)*, Xiamen, China, Jul. 2021. <span class="pub-badge pub-presenter" title="Presented by Rang Liu"><i class="fas fa-microphone" aria-hidden="true"></i> Presenter</span>
+1. S. Liu, P. Ni, **Rang Liu**, Y. Liu, M. Li, and Q. Liu, "[BS-RIS-user association and beamforming designs for RIS-aided cellular networks](https://ieeexplore.ieee.org/document/9580193)," in *Proc. IEEE/CIC Int. Conf. Commun. China (ICCC)*, Xiamen, China, pp. 563–568, Jul. 2021. <span class="pub-badge pub-presenter" title="Presented by Rang Liu"><i class="fas fa-microphone" aria-hidden="true"></i> Presenter</span>
 
 1. Q. Zhu, H. Li, **Rang Liu**, M. Li, and Q. Liu, "[Hybrid beamforming and passive reflection design for RIS-assisted mmWave MIMO systems](https://ieeexplore.ieee.org/document/9473829/)," in *Proc. IEEE Int. Conf. Commun. Workshops (ICC Workshops)*, Montreal, Canada, pp. 1–6, Jun. 2021.
 
@@ -274,3 +287,5 @@ in *Proc. Asilomar Conf. on Signals Systems and Computers*, Pacific Grove, CA, U
 1. H. Li, **Rang Liu**, M. Li, Q. Liu, and X. Li, "[IRS-enhanced wideband MU-MISO-OFDM communication systems](https://ieeexplore.ieee.org/document/9120639/)," in *Proc. IEEE Wireless Commun. Netw. Conf. (WCNC)*, Seoul, Korea (South), pp. 1–6, May 2020.
 
 1. H. Li, **Rang Liu**, M. Li, and Q. Liu, "[FP-based hybrid precoding with dynamic subarrays and low-resolution PSs](https://ieeexplore.ieee.org/document/8928111/)," in *Proc. Int. Conf. Wireless Commun. Signal Process. (WCSP)*, Xi’an, China, pp. 1–6, Oct. 2019.
+
+</div>

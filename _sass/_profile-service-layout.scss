@@ -1,0 +1,57 @@
+// The date and its entry stay adjacent in the reading order at every width.
+.page__content {
+  .dated-records,
+  .committee-records {
+    list-style: none;
+    margin: 0 0 1.5rem;
+    padding: 0;
+
+    > li {
+      display: grid;
+      gap: 0.15rem 1.25rem;
+      align-items: baseline;
+      margin: 0;
+      padding: 0.65rem 0;
+
+      + li { border-top: 1px solid $border-color; }
+      > * { min-width: 0; }
+    }
+  }
+
+  .dated-records > li > p {
+    margin: 0;
+    line-height: 1.55;
+  }
+
+  .dated-records > li > p:first-child,
+  .committee-records > li > span:last-child {
+    color: #526276;
+    font-size: 0.875rem;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .dated-records > li > p:first-child { font-weight: 600; }
+  .dated-records strong,
+  .organization-records strong { font-weight: 600; }
+
+  .subnav--service ~ h4 {
+    margin: 1.1rem 0 0.45rem;
+    font-size: 1rem;
+    font-weight: 600;
+  }
+
+  .organization-records {
+    margin: 0 0 1.25rem;
+    padding-left: 1.25rem;
+
+    > li { margin-bottom: 0.55rem; }
+    > li::marker { color: #738399; }
+  }
+}
+
+@media (min-width: 40rem) {
+  .page__content {
+    .dated-records > li { grid-template-columns: 10rem minmax(0, 1fr); }
+    .committee-records > li { grid-template-columns: minmax(0, 1fr) minmax(10rem, 30%); }
+  }
+}
