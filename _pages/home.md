@@ -9,11 +9,12 @@ sidebar: true
 
 I am currently a Humboldt Postdoctoral Research Fellow at the Institute for Digital Communications, Friedrich-Alexander University Erlangen-Nürnberg (FAU), where I work with [Prof. Robert Schober](https://www.idc.tf.fau.eu/faudir/prof-dr-ing-robert-schober/). I received the B.Eng. degree in Electronic and Information Engineering from Dalian University of Technology, Dalian, China, in 2018, and the Ph.D. degree in Information and Communication Engineering from the same university in 2023, under the supervision of [Prof. Ming Li](https://faculty.dlut.edu.cn/2014011075/en/index.htm). From September 2023 to March 2026, I was a Postdoctoral Scholar in the Department of Electrical Engineering and Computer Science at the University of California, Irvine, where I worked with [Prof. A. Lee Swindlehurst](https://github.com/LS-Wireless).
 
-My research interests include optimization and signal processing for wireless communication systems, with a particular focus on massive MIMO, reconfigurable intelligent surfaces, and integrated sensing and communication.
+My research interests include optimization and signal processing for wireless communication systems, with a particular focus on massive MIMO, reconfigurable intelligent surfaces, reconfigurable antennas, and integrated sensing and communication.
 
 <div class="research-tags">
   <span class="research-tag">ISAC</span>
   <span class="research-tag">RIS</span>
+  <span class="research-tag">Reconfigurable Antennas</span>
   <span class="research-tag">Massive MIMO</span>
   <span class="research-tag">MIMO-OFDM</span>
   <span class="research-tag">Beamforming</span>
@@ -56,6 +57,8 @@ My research interests include optimization and signal processing for wireless co
       <a href="https://ieeexplore.ieee.org/document/10634583">IEEE Transactions on Signal Processing paper</a>
       {% include publication-code.html repo="RangLiu0706/Parameter-Estimation-MIMO-OFDM-ISAC" stars=false %}
       <a href="https://signalprocessingsociety.org/events/sps-webinar-mimo-ofdm-isac-parameter-estimation-waveform-and-resource-allocation-design">IEEE SPS webinar</a>
+      <a href="https://rc.signalprocessingsociety.org/education/publication-webinars/sps_edu_web_xiao_071626">Video</a>
+      <a href="https://rc.signalprocessingsociety.org/education/publication-webinars/sps_edu_web_xiao_071626_sld">Slides</a>
     </div>
   </article>
 </div>
@@ -67,6 +70,10 @@ My research interests include optimization and signal processing for wireless co
 <div class="news-section">
   <ul class="news-timeline">
     <li>
+      <span class="news-date">Dec. 2026</span>
+      <span class="news-text">Co-presented a tutorial on clutter-aware ISAC with A. Lee Swindlehurst and Ming Li at <a href="https://www.idc.tf.fau.eu/2026/12/10/strong-idc-participation-at-ieee-globecom-2026-in-macau/">IEEE GLOBECOM 2026</a> in Macau.</span>
+    </li>
+    <li>
       <span class="news-date">Nov. 2026</span>
       <span class="news-text">Presented two papers at <a href="https://isac2026.isac-ieee.org/sites/default/files/downloads/2026-11/isac-2026_programme_v20261112.pdf">IEEE ISAC 2026</a> in Lisbon, Portugal: one on multiuser MIMO-AFDM beamforming and one on diffusion-based clutter suppression.</span>
     </li>
@@ -76,20 +83,20 @@ My research interests include optimization and signal processing for wireless co
     </li>
     <li>
       <span class="news-date">Oct. 2026</span>
-      <span class="news-text">Attended the International Workshop on Smart Antennas (WSA 2026) in Barcelona, Spain, and presented our work on <a href="https://arxiv.org/abs/2610.08550">pixel antenna arrays</a>.</span>
+      <span class="news-text">Attended the International Workshop on Smart Antennas (WSA 2026) in Barcelona, Spain, and presented our work on <a href="https://ieeexplore.ieee.org/document/11777966/">pixel antenna arrays</a>.</span>
     </li>
     <li>
       <span class="news-date">Oct. 2026</span>
       <span class="news-text">Named to the Stanford University/Elsevier list of the World's Top 2% Scientists.</span>
     </li>
-    <li>
-      <span class="news-date">Sep. 2026</span>
-      <span class="news-text">Received the <a href="/profile/#honors-awards" target="_self">2025 Liaoning Provincial Outstanding Doctoral Dissertation Award</a>.</span>
-    </li>
   </ul>
   <details class="news-archive">
     <summary class="news-toggle-btn"><i class="fas fa-chevron-down news-toggle-icon" aria-hidden="true"></i> <span class="news-label-collapsed">View Earlier News</span><span class="news-label-expanded">Hide Earlier News</span></summary>
     <ul class="news-timeline news-timeline-archive">
+      <li>
+        <span class="news-date">Sep. 2026</span>
+        <span class="news-text">Received the <a href="/profile/#honors-awards" target="_self">2025 Liaoning Provincial Outstanding Doctoral Dissertation Award</a>.</span>
+      </li>
       <li>
         <span class="news-date">Sep. 2026</span>
         <span class="news-text">Appointed Associate Editor of <a href="https://www.comsoc.org/publications/journals/ieee-ojcoms/ieee-open-journal-communications-society-editorial-board">IEEE Open Journal of the Communications Society</a> and <a href="https://www.comsoc.org/publications/journals/ieee-wcl/ieee-wireless-communications-letters-editorial-board">IEEE Wireless Communications Letters</a>.</span>

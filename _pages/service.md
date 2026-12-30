@@ -88,7 +88,7 @@ sidebar: true
 - Jul. 16, 2026
 
   [MIMO-OFDM ISAC: From Parameter Estimation to Waveform and Resource Allocation Design](https://signalprocessingsociety.org/events/sps-webinar-mimo-ofdm-isac-parameter-estimation-waveform-and-resource-allocation-design)<br>
-  IEEE Signal Processing Society Webinar, with Zichao Xiao.<br>
+  IEEE Signal Processing Society Webinar, with Zichao Xiao. [Video](https://rc.signalprocessingsociety.org/education/publication-webinars/sps_edu_web_xiao_071626) · [Slides](https://rc.signalprocessingsociety.org/education/publication-webinars/sps_edu_web_xiao_071626_sld)<br>
   Related paper: “[A novel joint angle-range-velocity estimation method for MIMO-OFDM ISAC systems](https://ieeexplore.ieee.org/document/10634583),” *IEEE Trans. Signal Process.*, 2024.
 
 - Mar. 13, 2024
