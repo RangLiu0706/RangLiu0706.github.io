@@ -1,0 +1,1540 @@
+# Publication list. Newest first within each group; the page is generated from this file.
+# authors : a trailing * marks a corresponding author; "Rang Liu" is set in bold automatically.
+# arxiv   : arXiv identifier only, e.g. "2603.13580".
+# topics  : drive the filter buttons on the Publications page.
+# url     : link for the title; preprints without it link to arXiv automatically.
+# Optional: number, pages, note, arxiv, code (owner/repo), highly_cited, presenter.
+# BibTeX entries and the counts on the homepage are generated from these fields.
+
+preprints:
+
+  # Not announced on arXiv yet: once it is, add  arxiv: "<id>"  and the title links itself.
+  - key: liu2027expected
+    title: "Expected ambiguity function shaping for multiuser MIMO-AFDM ISAC systems"
+    authors: ["Rang Liu", "M. Li", "A. L. Swindlehurst", "N. Franchi", "R. Schober"]
+    month: Jan
+    year: 2027
+    note: "submitted"
+    topics: [ISAC]
+
+  - key: jiang2026quantifying
+    title: "Quantifying the value of communication-waveform knowledge in cell-free OFDM-ISAC"
+    authors: ["P. Jiang", "Rang Liu", "Q. Liu", "M. Li", "R. Schober"]
+    url: https://arxiv.org/abs/2612.21467
+    month: Dec
+    year: 2026
+    note: "submitted to"
+    note_venue: "IEEE Trans. Wireless Commun."
+    arxiv: "2612.21467"
+    topics: [ISAC, Cell-free]
+
+  - key: zhang2026cooperative
+    title: "Cooperative OFDM-ISAC networks: Performance analysis and resource allocation"
+    authors: ["S. Zhang", "Rang Liu", "Q. Liu", "M. Li"]
+    url: https://arxiv.org/abs/2604.26552
+    month: Apr
+    year: 2026
+    note: "revised Dec. 2026"
+    arxiv: "2604.26552"
+    topics: [ISAC]
+
+  - key: liu2026extended
+    title: "Extended target sensing in MIMO-OFDM ISAC systems: Modeling, optimization and estimation"
+    authors: ["Rang Liu", "M. Li", "A. L. Swindlehurst"]
+    url: https://arxiv.org/abs/2603.13580
+    month: Mar
+    year: 2026
+    note: "submitted"
+    arxiv: "2603.13580"
+    topics: [ISAC]
+
+books:
+
+  - key: liu2026integrated
+    title: "Integrated Sensing and Communications with RISs"
+    authors: ["Rang Liu", "M. Li", "X. Meng", "F. Liu", "A. L. Swindlehurst"]
+    url: https://doi.org/10.1007/978-981-95-1814-2_21
+    venue: "Reconfigurable Intelligent Surfaces for Wireless Communications: Modeling, Architectures, and Applications"
+    address: "Singapore"
+    publisher: "Springer"
+    pages: "609–637"
+    month: Jun
+    year: 2026
+    publisher_link: https://link.springer.com/chapter/10.1007/978-981-95-1814-2_21
+    publisher_label: Springer
+    topics: [ISAC, RIS]
+
+  - key: li2024reconfigurable
+    title: "Reconfigurable Intelligent Surface Empowered Integrated Sensing and Communications: Principle, Modeling, and Optimization"
+    authors: ["M. Li", "Rang Liu", "H. Luo", "Q. Liu"]
+    url: https://doi.org/10.1016/B978-0-44-322143-9.00010-2
+    venue: "Integrated Sensing and Communications for Future Wireless Networks: Principles, Advances and Key Enabling Technologies"
+    venue_url: https://shop.elsevier.com/books/integrated-sensing-and-communications-for-future-wireless-networks/kaushik/978-0-443-22143-9
+    editor: "A. Kaushik"
+    address: "Amsterdam, The Netherlands"
+    publisher: "Elsevier"
+    chapter: 3
+    pages: "71–93"
+    month: Nov
+    year: 2024
+    publisher_link: https://www.sciencedirect.com/science/article/pii/B9780443221439000102
+    publisher_label: ScienceDirect
+    topics: [ISAC, RIS]
+
+journals_first:
+
+  - key: liu2026multi
+    title: "Multi-domain optimization framework for ISAC: From electromagnetic shaping to network cooperation"
+    authors: ["Rang Liu*", "M. Li", "M. Zafari", "B. Ottersten", "A. L. Swindlehurst"]
+    url: https://ieeexplore.ieee.org/document/11347588/
+    venue: "IEEE Wireless Commun."
+    volume: 33
+    number: 5
+    pages: "220–229"
+    month: Oct
+    year: 2026
+    arxiv: "2506.16011"
+    code: RangLiu0706/Multi-Domain-Optimization-for-ISAC
+    topics: [ISAC, Reconfigurable antennas]
+
+  - key: liu2026clutter
+    title: "Clutter-aware integrated sensing and communication: Models, methods, and future directions"
+    authors: ["Rang Liu", "P. Li", "M. Li", "A. L. Swindlehurst*"]
+    url: https://ieeexplore.ieee.org/document/11456914/
+    venue: "Proceedings of the IEEE"
+    volume: 114
+    number: 1
+    pages: "52–92"
+    month: Jan
+    year: 2026
+    arxiv: "2602.10537"
+    code: RangLiu0706/Clutter-Aware-ISAC-Tutorial
+    topics: [ISAC]
+
+  - key: liu2026array
+    title: "Joint array partitioning and beamforming designs in ISAC systems: A Bayesian CRB perspective"
+    authors: ["Rang Liu*", "M. Li", "A. L. Swindlehurst"]
+    url: https://ieeexplore.ieee.org/document/11159118/
+    venue: "IEEE J. Sel. Areas Commun. (JSAC)"
+    volume: 44
+    pages: "150–164"
+    month: Jan
+    year: 2026
+    arxiv: "2503.13870"
+    topics: [ISAC]
+
+  - key: liu2025doa
+    title: "DOA estimation-oriented joint array partitioning and beamforming designs for ISAC systems"
+    authors: ["Rang Liu*", "M. Li", "Q. Liu", "A. L. Swindlehurst"]
+    url: https://ieeexplore.ieee.org/document/10810291
+    venue: "IEEE Trans. Wireless Commun."
+    volume: 24
+    number: 3
+    pages: "2052–2066"
+    month: Mar
+    year: 2025
+    arxiv: "2410.12923"
+    topics: [ISAC]
+
+  - key: liu2024snr
+    title: "SNR/CRB-constrained joint beamforming and reflection designs for RIS-ISAC systems"
+    authors: ["Rang Liu", "M. Li*", "Q. Liu", "A. L. Swindlehurst"]
+    url: https://ieeexplore.ieee.org/document/10364735
+    venue: "IEEE Trans. Wireless Commun."
+    volume: 23
+    number: 7
+    pages: "7456–7470"
+    month: Jul
+    year: 2024
+    arxiv: "2301.11134"
+    code: RangLiu0706/SNR-CRB-constrained-beamforming-for-RIS-ISAC
+    highly_cited: true
+    topics: [ISAC, RIS]
+
+  - key: liu2023integrated
+    title: "Integrated sensing and communication with reconfigurable intelligent surfaces: Opportunities, applications, and future directions"
+    authors: ["Rang Liu", "M. Li*", "H. Luo", "Q. Liu", "A. L. Swindlehurst"]
+    url: https://ieeexplore.ieee.org/document/10077119/
+    venue: "IEEE Wireless Commun."
+    volume: 30
+    number: 1
+    pages: "50–57"
+    month: Feb
+    year: 2023
+    arxiv: "2206.08518"
+    code: RangLiu0706/RIS_ISAC_magazine
+    highly_cited: true
+    topics: [ISAC, RIS]
+
+  - key: liu2023transmit
+    title: "Joint transmit waveform and reflection design for RIS-assisted MIMO radar systems"
+    authors: ["Rang Liu", "M. Li*", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/9950493/
+    venue: "IEEE Commun. Lett."
+    volume: 27
+    number: 2
+    pages: "615–619"
+    month: Feb
+    year: 2023
+    topics: [ISAC, RIS]
+
+  - key: liu2023end
+    title: "End-to-end learning for symbol-level precoding and detection with adaptive modulation"
+    authors: ["Rang Liu", "Z. Bo", "M. Li*", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/9928318
+    venue: "IEEE Wireless Commun. Lett."
+    volume: 12
+    number: 1
+    pages: "50–54"
+    month: Jan
+    year: 2023
+    arxiv: "2210.13744"
+    topics: [Symbol-level precoding, Machine learning]
+
+  - key: liu2022transmit
+    title: "Joint transmit waveform and passive beamforming design for RIS-aided DFRC systems"
+    authors: ["Rang Liu", "M. Li*", "Y. Liu", "Q. Wu", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/9769997
+    venue: "IEEE J. Sel. Topics Signal Process. (JSTSP)"
+    volume: 16
+    number: 5
+    pages: "995–1010"
+    month: Aug
+    year: 2022
+    arxiv: "2112.08861"
+    code: RangLiu0706/waveform-design-for-RIS-ISAC
+    highly_cited: true
+    topics: [ISAC, RIS]
+
+  - key: liu2022waveform
+    title: "Joint waveform and filter designs for STAP-SLP-based MIMO-DFRC systems"
+    authors: ["Rang Liu", "M. Li*", "Q. Liu", "A. L. Swindlehurst"]
+    url: https://ieeexplore.ieee.org/document/9724259
+    venue: "IEEE J. Sel. Areas Commun. (JSAC)"
+    volume: 40
+    number: 6
+    pages: "1918–1931"
+    month: Jun
+    year: 2022
+    code: RangLiu0706/waveform-designs-for-STAP-SLP-based-MIMO-ISAC
+    topics: [ISAC, Symbol-level precoding]
+
+  - key: liu2021dual
+    title: "Dual-functional radar-communication waveform design: A symbol-level precoding approach"
+    authors: ["Rang Liu", "M. Li*", "Q. Liu", "A. L. Swindlehurst"]
+    url: https://ieeexplore.ieee.org/document/9534484
+    venue: "IEEE J. Sel. Topics Signal Process. (JSTSP)"
+    volume: 15
+    number: 6
+    pages: "1316–1331"
+    month: Nov
+    year: 2021
+    arxiv: "2108.05043"
+    topics: [ISAC, Symbol-level precoding]
+
+  - key: liu2021intelligent
+    title: "Intelligent reflecting surface based passive information transmission: A symbol-level precoding approach"
+    authors: ["Rang Liu", "M. Li*", "Q. Liu", "A. L. Swindlehurst", "Q. Wu"]
+    url: https://ieeexplore.ieee.org/document/9435988
+    venue: "IEEE Trans. Veh. Technol."
+    volume: 70
+    number: 7
+    pages: "6735–6749"
+    month: Jul
+    year: 2021
+    arxiv: "2007.14738"
+    code: RangLiu0706/RIS-based-passive-information-transmission
+    topics: [RIS, Symbol-level precoding]
+
+  - key: liu2021symbol
+    title: "Joint symbol-level precoding and reflecting designs for IRS-enhanced MU-MISO systems"
+    authors: ["Rang Liu", "M. Li*", "Q. Liu", "A. L. Swindlehurst"]
+    url: https://ieeexplore.ieee.org/document/9219206
+    venue: "IEEE Trans. Wireless Commun."
+    volume: 20
+    number: 2
+    pages: "798–811"
+    month: Feb
+    year: 2021
+    code: RangLiu0706/RIS-enhanced-SLP-for-MU-MISO
+    topics: [RIS, Symbol-level precoding]
+
+  - key: liu2020secure
+    title: "Secure symbol-level precoding in MU-MISO wiretap systems"
+    authors: ["Rang Liu", "M. Li*", "Q. Liu", "A. L. Swindlehurst"]
+    url: https://ieeexplore.ieee.org/document/9068286
+    venue: "IEEE Trans. Inf. Forens. Security"
+    volume: 15
+    pages: "3359–3373"
+    month: Apr
+    year: 2020
+    topics: [Symbol-level precoding]
+
+  - key: liu2019symbol
+    title: "Symbol-level hybrid precoding in mmWave multiuser MISO systems"
+    authors: ["Rang Liu", "H. Li", "M. Li*"]
+    url: https://ieeexplore.ieee.org/document/8756035
+    venue: "IEEE Commun. Lett."
+    volume: 23
+    number: 9
+    pages: "1636–1639"
+    month: Sep
+    year: 2019
+    topics: [Symbol-level precoding, Hybrid beamforming]
+
+journals_corresponding:
+
+  - key: sun20261
+    title: "1-bit DAC/ADC transceiver designs for efficient MIMO-ISAC systems"
+    authors: ["Y. Sun", "Rang Liu*", "M. Li", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/11389915/
+    venue: "IEEE Trans. Commun."
+    volume: 74
+    pages: "4694–4709"
+    month: Feb
+    year: 2026
+    topics: [ISAC]
+
+  - key: zhang2025target
+    title: "Target detection in ISAC systems with active RISs: A multi-perspective observation approach"
+    authors: ["S. Zhang", "Rang Liu*", "M. Li", "W. Wang", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/11015517
+    venue: "IEEE Trans. Cogn. Commun. Netw."
+    volume: 11
+    number: 5
+    pages: "2923–2937"
+    month: Oct
+    year: 2025
+    arxiv: "2501.06449"
+    topics: [ISAC, RIS]
+
+  - key: xiao2025sparsity
+    title: "Sparsity exploitation via joint receive processing and transmit beamforming design for MIMO-OFDM ISAC systems"
+    authors: ["Z. Xiao", "Rang Liu*", "M. Li", "W. Wang", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/10736664
+    venue: "IEEE Trans. Commun."
+    volume: 73
+    number: 5
+    pages: "3593–3607"
+    month: May
+    year: 2025
+    arxiv: "2312.17454"
+    code: RangLiu0706/Sparsity-Exploitation-MIMO-OFDM-ISAC
+    topics: [ISAC]
+
+  - key: xiao2024angle
+    title: "A novel joint angle-range-velocity estimation method for MIMO-OFDM ISAC systems"
+    authors: ["Z. Xiao", "Rang Liu*", "M. Li", "Q. Liu", "A. L. Swindlehurst"]
+    url: https://ieeexplore.ieee.org/document/10634583
+    venue: "IEEE Trans. Signal Process."
+    volume: 72
+    pages: "3805–3818"
+    month: Aug
+    year: 2024
+    arxiv: "2308.03387"
+    code: RangLiu0706/Parameter-Estimation-MIMO-OFDM-ISAC
+    topics: [ISAC]
+
+  - key: chu2024beamforming
+    title: "Joint beamforming and reflection design for secure RIS-ISAC systems"
+    authors: ["J. Chu", "Z. Lu", "Rang Liu*", "M. Li*", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/10298597
+    venue: "IEEE Trans. Veh. Technol."
+    volume: 73
+    number: 3
+    pages: "4471–4475"
+    month: Mar
+    year: 2024
+    highly_cited: true
+    topics: [ISAC, RIS]
+
+  - key: luo2023ris
+    title: "RIS-aided integrated sensing and communication: Joint beamforming and reflection design"
+    authors: ["H. Luo", "Rang Liu*", "M. Li*", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/10052711/
+    venue: "IEEE Trans. Veh. Technol."
+    volume: 72
+    number: 7
+    pages: "9626–9630"
+    month: Jul
+    year: 2023
+    arxiv: "2302.11249"
+    code: RangLiu0706/RIS-ISAC-Beamforming
+    topics: [ISAC, RIS]
+
+  - key: chu2023secure
+    title: "Joint secure transmit beamforming designs for integrated sensing and communication systems"
+    authors: ["J. Chu", "Rang Liu*", "M. Li*", "Y. Liu", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/9968163
+    venue: "IEEE Trans. Veh. Technol."
+    volume: 72
+    number: 4
+    pages: "4778–4791"
+    month: Apr
+    year: 2023
+    arxiv: "2212.00347"
+    topics: [ISAC]
+
+  - key: luo2022beamforming
+    title: "Joint beamforming design for RIS-assisted integrated sensing and communication systems"
+    authors: ["H. Luo", "Rang Liu*", "M. Li*", "Y. Liu", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/9852716
+    venue: "IEEE Trans. Veh. Technol."
+    volume: 71
+    number: 12
+    pages: "13393–13397"
+    month: Dec
+    year: 2022
+    arxiv: "2208.01854"
+    highly_cited: true
+    topics: [ISAC, RIS]
+
+  - key: xiao2022low
+    title: "Low-complexity designs of symbol-level precoding for MU-MISO systems"
+    authors: ["Z. Xiao", "Rang Liu*", "M. Li", "Y. Liu", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/9770790
+    venue: "IEEE Trans. Commun."
+    volume: 70
+    number: 7
+    pages: "4624–4639"
+    month: Jul
+    year: 2022
+    arxiv: "2205.00891"
+    topics: [Symbol-level precoding]
+
+journals_coauthor:
+
+  - key: liu2026reconfigurable
+    title: "Reconfigurable antenna arrays: Bridging electromagnetics and signal processing"
+    authors: ["M. Liu", "M. Li", "Rang Liu", "Q. Liu", "A. L. Swindlehurst"]
+    url: https://ieeexplore.ieee.org/document/11480925
+    venue: "IEEE Commun. Mag."
+    volume: 64
+    number: 12
+    pages: "224–230"
+    month: Dec
+    year: 2026
+    arxiv: "2510.17113"
+    topics: [Reconfigurable antennas]
+
+  - key: li2026hardware
+    title: "Hardware impairment-aware robust and secure transmission for active RIS-assisted systems with colluding eavesdroppers"
+    authors: ["Y. Li", "J. Zhu", "H. Fang", "Rang Liu", "B. Li", "Y. Zou"]
+    url: https://ieeexplore.ieee.org/document/11626915/
+    venue: "IEEE Internet Things J."
+    volume: 13
+    number: 20
+    pages: "46894–46906"
+    month: Oct
+    year: 2026
+    topics: [RIS]
+
+  - key: liu2026clutterb
+    title: "Clutter suppression in ISAC systems with compound reconfigurable antenna arrays"
+    authors: ["M. Liu", "M. Li", "Rang Liu", "Q. Liu", "A. L. Swindlehurst"]
+    url: https://ieeexplore.ieee.org/document/11705430/
+    venue: "IEEE Trans. Wireless Commun."
+    volume: 25
+    pages: "24160–24175"
+    year: 2026
+    arxiv: "2508.16055"
+    topics: [ISAC, Reconfigurable antennas]
+
+  - key: liu2026tri
+    title: "Tri-timescale beamforming design for tri-hybrid architectures with reconfigurable antennas"
+    authors: ["M. Liu", "M. Li", "Rang Liu", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/11664227
+    venue: "IEEE Trans. Wireless Commun."
+    volume: 25
+    pages: "22195–22210"
+    month: Aug
+    year: 2026
+    arxiv: "2503.03620"
+    topics: [Reconfigurable antennas, Hybrid beamforming]
+
+  - key: li2026ofdm
+    title: "OFDM-ISAC beyond CP limit: Performance analysis and mitigation algorithms"
+    authors: ["P. Li", "M. Li", "Rang Liu", "Q. Liu", "A. L. Swindlehurst"]
+    url: https://ieeexplore.ieee.org/document/11614104
+    venue: "IEEE Trans. Signal Process."
+    volume: 74
+    pages: "3033–3048"
+    month: Jul
+    year: 2026
+    arxiv: "2511.17878"
+    topics: [ISAC]
+
+  - key: li2026ris
+    title: "RIS-empowered anti-jamming integrated communications and sensing systems"
+    authors: ["Z. Li", "Z. Zhu", "Z. Chu", "Rang Liu", "K. Gong", "P. Xiao", "I. Lee"]
+    url: https://ieeexplore.ieee.org/document/11224478/
+    venue: "IEEE Trans. Veh. Technol."
+    volume: 75
+    number: 5
+    pages: "8717–8722"
+    month: May
+    year: 2026
+    topics: [ISAC, RIS]
+
+  - key: jiang2026graph
+    title: "Graph learning for cooperative cell-free ISAC systems: From optimization to estimation"
+    authors: ["P. Jiang", "M. Li", "Rang Liu", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/11449475/
+    venue: "IEEE Trans. Wireless Commun."
+    volume: 25
+    pages: "13992–14008"
+    month: Mar
+    year: 2026
+    arxiv: "2507.06612"
+    topics: [ISAC, Cell-free, Machine learning]
+
+  - key: lee2026integrated
+    title: "Integrated polarimetric sensing and communication with polarization-reconfigurable arrays"
+    authors: ["B. Lee*", "Rang Liu", "D. J. Love", "J. V. Krogmeier", "A. L. Swindlehurst"]
+    url: https://ieeexplore.ieee.org/document/11358846/
+    venue: "IEEE Trans. Wireless Commun."
+    volume: 25
+    pages: "10618–10634"
+    month: Jan
+    year: 2026
+    arxiv: "2506.23410"
+    topics: [ISAC, Reconfigurable antennas]
+
+  - key: nguyen2026exploiting
+    title: "Exploiting symmetric non-convexity for multi-objective symbol-level DFRC signal design"
+    authors: ["L. V. Nguyen*", "Rang Liu", "N. T. Nguyen", "M. Juntti", "B. Ottersten", "A. L. Swindlehurst"]
+    url: https://ieeexplore.ieee.org/document/11360621/
+    venue: "IEEE Trans. Wireless Commun."
+    volume: 25
+    pages: "10530–10545"
+    month: Jan
+    year: 2026
+    arxiv: "2504.14281"
+    topics: [ISAC, Symbol-level precoding]
+
+  - key: liu2026symbol
+    title: "Symbol-level precoding for systems with improper Gaussian interference"
+    authors: ["L. Liu*", "Rang Liu", "L. V. Nguyen", "A. L. Swindlehurst"]
+    url: https://ieeexplore.ieee.org/document/11299458/
+    venue: "IEEE Trans. Wireless Commun."
+    volume: 25
+    pages: "8564–8579"
+    month: Jan
+    year: 2026
+    arxiv: "2409.07034"
+    topics: [Symbol-level precoding]
+
+  - key: li2025sensing
+    title: "Sensing-oriented adaptive resource allocation designs for OFDM-ISAC systems"
+    authors: ["P. Li", "M. Li*", "Rang Liu", "Q. Liu", "A. L. Swindlehurst"]
+    url: https://ieeexplore.ieee.org/document/11271832
+    venue: "IEEE Trans. Signal Process."
+    volume: 73
+    pages: "5121–5135"
+    month: Dec
+    year: 2025
+    arxiv: "2504.06605"
+    topics: [ISAC]
+
+  - key: li2025active
+    title: "Active reconfigurable intelligent surface assisted integrated sensing, communications and computation energy-constrained networks"
+    authors: ["Y. Li", "J. Zhu", "Y. Zou", "Rang Liu", "B. Ning", "Y. Lou", "H. Hui", "Q. Zhang"]
+    url: https://ieeexplore.ieee.org/document/11087619/
+    venue: "IEEE Trans. Commun."
+    volume: 73
+    number: 12
+    pages: "14548–14561"
+    month: Dec
+    year: 2025
+    topics: [ISAC, RIS]
+
+  - key: xu2025non
+    title: "Non-reciprocal reconfigurable intelligent surfaces"
+    authors: ["J. Xu", "H. Wang", "Rang Liu", "J. A. Nossek", "A. L. Swindlehurst"]
+    url: https://ieeexplore.ieee.org/document/11098513
+    venue: "IEEE Wireless Commun. Lett."
+    volume: 14
+    number: 10
+    pages: "3329–3333"
+    month: Oct
+    year: 2025
+    arxiv: "2411.15617"
+    topics: [RIS]
+
+  - key: li2025low
+    title: "Low range-Doppler sidelobe ISAC waveform design: A low-complexity approach"
+    authors: ["P. Li", "M. Li*", "Rang Liu", "Q. Liu", "A. L. Swindlehurst"]
+    url: https://ieeexplore.ieee.org/document/11004445
+    venue: "IEEE Trans. Veh. Technol."
+    volume: 74
+    number: 10
+    pages: "16544–16549"
+    month: Oct
+    year: 2025
+    arxiv: "2503.11949"
+    topics: [ISAC]
+
+  - key: jiang2025waveform
+    title: "Joint waveform and beamforming design in RIS-ISAC systems: A model-driven learning approach"
+    authors: ["P. Jiang", "M. Li*", "Rang Liu", "W. Wang", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/10857301
+    venue: "IEEE Trans. Commun."
+    volume: 73
+    number: 8
+    pages: "6469–6483"
+    month: Aug
+    year: 2025
+    arxiv: "2502.14325"
+    topics: [ISAC, RIS, Machine learning]
+
+  - key: jiang2025slp
+    title: "SLP-based dual-functional waveform design for ISAC systems: A deep learning approach"
+    authors: ["P. Jiang", "M. Li*", "Rang Liu", "W. Wang", "Q. Liu*"]
+    url: https://ieeexplore.ieee.org/document/10902060
+    venue: "IEEE Trans. Veh. Technol."
+    volume: 74
+    number: 7
+    pages: "11105–11119"
+    month: Jul
+    year: 2025
+    topics: [ISAC, Symbol-level precoding, Machine learning]
+
+  - key: liu2025distributed
+    title: "Distributed distortion-aware beamforming designs for cell-free mMIMO systems"
+    authors: ["M. Liu", "M. Li*", "Rang Liu", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/10869384
+    venue: "IEEE J. Sel. Topics Signal Process. (JSTSP)"
+    volume: 19
+    number: 2
+    pages: "381–397"
+    month: Mar
+    year: 2025
+    arxiv: "2503.03598"
+    code: RangLiu0706/Distributed-Distortion-Aware-Beamforming-Designs-for-CF-mMIMO-Systems
+    code_stars: false
+    topics: [Cell-free]
+
+  - key: liu2025dynamic
+    title: "Dynamic hybrid beamforming designs for ELAA near-field communications"
+    authors: ["M. Liu", "M. Li*", "Rang Liu", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/10845800
+    venue: "IEEE J. Sel. Areas Commun. (JSAC)"
+    volume: 43
+    number: 3
+    pages: "644–658"
+    month: Mar
+    year: 2025
+    arxiv: "2409.03560"
+    topics: [Hybrid beamforming]
+
+  - key: li2025mimo
+    title: "MIMO-OFDM ISAC waveform design for range-Doppler sidelobe suppression"
+    authors: ["P. Li", "M. Li*", "Rang Liu", "Q. Liu", "A. L. Swindlehurst"]
+    url: https://ieeexplore.ieee.org/document/10771629/
+    venue: "IEEE Trans. Wireless Commun."
+    volume: 24
+    number: 2
+    pages: "1001–1015"
+    month: Feb
+    year: 2025
+    arxiv: "2406.17218"
+    code: RangLiu0706/MIMO-OFDM-ISAC-Waveform-Sidelobe-Suppression
+    highly_cited: true
+    topics: [ISAC]
+
+  - key: zhang2024multipath
+    title: "Multipath exploitation for fluctuating target detection in RIS-assisted ISAC systems"
+    authors: ["S. Zhang", "Z. Xiao", "Rang Liu", "M. Li*", "W. Wang", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/10564104
+    venue: "IEEE Wireless Commun. Lett."
+    volume: 13
+    number: 9
+    pages: "2392–2396"
+    month: Sep
+    year: 2024
+    arxiv: "2406.00604"
+    topics: [ISAC, RIS]
+
+  - key: zhu2024cramer
+    title: "Cramer-Rao bound optimization for active RIS-empowered ISAC systems"
+    authors: ["Q. Zhu", "M. Li*", "Rang Liu", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/10496515
+    venue: "IEEE Trans. Wireless Commun."
+    volume: 23
+    number: 9
+    pages: "11723–11736"
+    month: Sep
+    year: 2024
+    arxiv: "2309.09207"
+    code: RangLiu0706/Active-RIS-ISAC-CRB
+    topics: [ISAC, RIS]
+
+  - key: zhang2024sensing
+    title: "Joint sensing and communication optimization in target-mounted STARS-assisted vehicular networks: A MADRL approach"
+    authors: ["H. Zhang", "Rang Liu", "M. Li*", "W. Wang", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/10436358
+    venue: "IEEE Trans. Veh. Technol."
+    volume: 73
+    number: 7
+    pages: "10011–10025"
+    month: Jul
+    year: 2024
+    arxiv: "2311.10352"
+    topics: [ISAC, RIS, Machine learning]
+
+  - key: liu2024transmit
+    title: "Joint transmit beamforming and receive filter design for cooperative multi-static ISAC networks"
+    authors: ["S. Liu", "M. Li*", "Rang Liu", "W. Wang", "Q. Liu*"]
+    url: https://ieeexplore.ieee.org/document/10496487/
+    venue: "IEEE Wireless Commun. Lett."
+    volume: 13
+    number: 6
+    pages: "1700–1704"
+    month: Jun
+    year: 2024
+    topics: [ISAC]
+
+  - key: liu2023drl
+    title: "DRL-based secrecy rate optimization for RIS-assisted secure ISAC systems"
+    authors: ["Q. Liu", "Y. Zhu", "M. Li*", "Rang Liu", "Y. Liu", "Z. Lu"]
+    url: https://ieeexplore.ieee.org/document/10193812/
+    venue: "IEEE Trans. Veh. Technol."
+    volume: 72
+    number: 12
+    pages: "16871–16875"
+    month: Dec
+    year: 2023
+    topics: [ISAC, RIS, Machine learning]
+
+  - key: zhu2023transceiver
+    title: "Joint transceiver beamforming and reflecting design for active RIS-aided ISAC systems"
+    authors: ["Q. Zhu", "M. Li*", "Rang Liu", "Q. Liu*"]
+    url: https://ieeexplore.ieee.org/document/10054402/
+    venue: "IEEE Trans. Veh. Technol."
+    volume: 72
+    number: 7
+    pages: "9636–9640"
+    month: Jul
+    year: 2023
+    arxiv: "2302.10616"
+    code: RangLiu0706/Active-RIS-ISAC-detection
+    highly_cited: true
+    topics: [ISAC, RIS]
+
+  - key: liu2023bs
+    title: "Joint BS-RIS-user association and beamforming design for RIS-assisted cellular networks"
+    authors: ["S. Liu", "Rang Liu", "M. Li*", "Y. Liu", "Q. Liu*"]
+    url: https://ieeexplore.ieee.org/document/9996967
+    venue: "IEEE Trans. Veh. Technol."
+    volume: 72
+    number: 5
+    pages: "6113–6128"
+    month: May
+    year: 2023
+    arxiv: "2210.17260"
+    topics: [RIS]
+
+  - key: ni2022partially
+    title: "Partially distributed beamforming design for RIS-aided cell-free networks"
+    authors: ["P. Ni", "M. Li*", "Rang Liu", "Q. Liu*"]
+    url: https://ieeexplore.ieee.org/document/9847407/
+    venue: "IEEE Trans. Veh. Technol."
+    volume: 71
+    number: 12
+    pages: "13377–13381"
+    month: Dec
+    year: 2022
+    arxiv: "2208.05210"
+    topics: [RIS, Cell-free]
+
+  - key: zhu2022beamforming
+    title: "Joint beamforming designs for active reconfigurable intelligent surface: A sub-connected array architecture"
+    authors: ["Q. Zhu", "M. Li*", "Rang Liu", "Y. Liu", "Q. Liu*"]
+    url: https://ieeexplore.ieee.org/document/9913498/
+    venue: "IEEE Trans. Commun."
+    volume: 70
+    number: 11
+    pages: "7628–7643"
+    month: Nov
+    year: 2022
+    arxiv: "2210.02053"
+    topics: [RIS, Hybrid beamforming]
+
+  - key: wang2022user
+    title: "Joint user association and hybrid beamforming designs for cell-free mmWave MIMO communications"
+    authors: ["Z. Wang", "M. Li*", "Rang Liu", "Q. Liu*"]
+    url: https://ieeexplore.ieee.org/document/9910182/
+    venue: "IEEE Trans. Commun."
+    volume: 70
+    number: 11
+    pages: "7307–7321"
+    month: Nov
+    year: 2022
+    topics: [Hybrid beamforming, Cell-free]
+
+  - key: swindlehurst2022channel
+    title: "Channel estimation with reconfigurable intelligent surfaces – A general framework"
+    authors: ["A. L. Swindlehurst*", "G. Zhou", "Rang Liu", "C. Pan", "M. Li"]
+    url: https://ieeexplore.ieee.org/document/9771077
+    venue: "Proceedings of the IEEE"
+    volume: 110
+    number: 9
+    pages: "1312–1338"
+    month: Sep
+    year: 2022
+    arxiv: "2110.00553"
+    highly_cited: true
+    topics: [RIS]
+
+  - key: ni2022user
+    title: "User association and hybrid beamforming designs for cooperative mmWave MIMO systems"
+    authors: ["P. Ni", "Rang Liu", "M. Li*", "Q. Liu*"]
+    url: https://ieeexplore.ieee.org/document/9831052
+    venue: "IEEE Trans. Signal Inf. Process. Netw."
+    volume: 8
+    pages: "641–654"
+    month: Jul
+    year: 2022
+    arxiv: "2208.05215"
+    topics: [Hybrid beamforming]
+
+  - key: cai2022irs
+    title: "IRS-assisted multicell multiband systems: Practical reflection model and joint beamforming design"
+    authors: ["W. Cai", "Rang Liu", "M. Li", "Y. Liu", "Q. Wu", "Q. Liu*"]
+    url: https://ieeexplore.ieee.org/document/9759366/
+    venue: "IEEE Trans. Commun."
+    volume: 70
+    number: 6
+    pages: "3897–3911"
+    month: Jun
+    year: 2022
+    arxiv: "2204.06351"
+    topics: [RIS]
+
+  - key: bo2021deep
+    title: "Deep learning based efficient symbol-level precoding design for MU-MISO systems"
+    authors: ["Z. Bo", "Rang Liu", "M. Li*", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/9468383
+    venue: "IEEE Trans. Veh. Technol."
+    volume: 70
+    number: 8
+    pages: "8309–8313"
+    month: Aug
+    year: 2021
+    arxiv: "2104.09799"
+    topics: [Symbol-level precoding, Machine learning]
+
+  - key: ma2020passive
+    title: "Passive information transmission in intelligent reflecting surface aided MISO systems"
+    authors: ["Y. Ma", "Rang Liu", "M. Li*", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/9154740
+    venue: "IEEE Commun. Lett."
+    volume: 24
+    number: 12
+    pages: "2951–2955"
+    month: Dec
+    year: 2020
+    topics: [RIS]
+
+conferences_first:
+
+  - key: liu2026multiuser
+    title: "Multiuser MIMO-AFDM beamforming for ISAC in doubly dispersive channels"
+    authors: ["Rang Liu", "M. Li", "A. L. Swindlehurst", "N. Franchi", "R. Schober"]
+    url: https://arxiv.org/abs/2607.05119
+    venue: "Proc. IEEE 1st Annu. Integr. Sens. Commun. Conf. (ISAC)"
+    location: "Lisbon, Portugal"
+    month: Nov
+    day: 16
+    year: 2026
+    arxiv: "2607.05119"
+    presenter: true
+    topics: [ISAC]
+
+  - key: liu2025crb
+    title: "CRB optimization using a parametric scattering model for extended targets in ISAC systems"
+    authors: ["Rang Liu", "A. L. Swindlehurst", "M. Li"]
+    url: https://ieeexplore.ieee.org/document/11031847/
+    venue: "Proc. IEEE Int. Radar Conf."
+    pages: "1–6"
+    location: "Atlanta, GA, USA"
+    month: May
+    year: 2025
+    arxiv: "2411.00145"
+    presenter: true
+    topics: [ISAC]
+
+  - key: liu2025space
+    title: "Joint space-time adaptive processing and beamforming design for cell-free ISAC systems"
+    authors: ["Rang Liu", "M. Li", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/10887688/
+    venue: "Proc. IEEE Int. Conf. Acoust., Speech, Signal Process. (ICASSP)"
+    pages: "1–5"
+    location: "Hyderabad, India"
+    month: Apr
+    year: 2025
+    arxiv: "2410.14642"
+    presenter: true
+    topics: [ISAC, Cell-free]
+
+  - key: liu2024crb
+    title: "CRB optimization for joint array partitioning and beamforming design in ISAC systems"
+    authors: ["Rang Liu", "A. L. Swindlehurst", "M. Li"]
+    url: https://ieeexplore.ieee.org/document/10942840/
+    venue: "Proc. Asilomar Conf. on Signals Systems and Computers"
+    pages: "898–902"
+    location: "Pacific Grove, CA, USA"
+    month: Oct
+    year: 2024
+    presenter: true
+    topics: [ISAC]
+
+  - key: liu2023transmitb
+    title: "Joint transmit/receive antenna selection and beamforming design for ISAC systems"
+    authors: ["Rang Liu", "M. Li", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/10437147/
+    venue: "Proc. IEEE Global Commun. Conf. (GLOBECOM)"
+    pages: "3118–3123"
+    location: "Kuala Lumpur, Malaysia"
+    month: Dec
+    year: 2023
+    presenter: true
+    topics: [ISAC]
+
+  - key: liu2022beamforming
+    title: "Joint beamforming and reflection design for RIS-assisted ISAC systems"
+    authors: ["Rang Liu", "M. Li", "A. L. Swindlehurst"]
+    url: https://ieeexplore.ieee.org/document/9909807/
+    venue: "Proc. European Signal Process. Conf. (EUSIPCO)"
+    pages: "997–1001"
+    location: "Belgrade, Serbia"
+    month: Aug
+    year: 2022
+    note: "invited paper"
+    arxiv: "2203.00265"
+    presenter: true
+    topics: [ISAC, RIS]
+
+  - key: liu2022transmitb
+    title: "Joint transmit waveform and receive filter design for dual-functional radar-communication systems"
+    authors: ["Rang Liu", "M. Li", "Q. Liu", "A. L. Swindlehurst"]
+    url: https://ieeexplore.ieee.org/document/9838990/
+    venue: "Proc. IEEE Int. Conf. Commun. (ICC)"
+    pages: "5116–5121"
+    location: "Seoul, South Korea"
+    month: May
+    year: 2022
+    presenter: true
+    topics: [ISAC]
+
+  - key: liu2021symbolb
+    title: "Symbol-level precoding design for dual-functional radar-communication systems"
+    authors: ["Rang Liu", "M. Li", "Y. Liu", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/9500781/
+    venue: "Proc. IEEE Int. Conf. Commun. (ICC)"
+    pages: "1–6"
+    location: "Montreal, Canada"
+    month: Jun
+    year: 2021
+    presenter: true
+    topics: [ISAC, Symbol-level precoding]
+
+  - key: liu2020secureb
+    title: "Secure symbol-level precoding design for QAM signals in MU-MISO wiretap systems"
+    authors: ["Rang Liu", "H. Li", "M. Li", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/9149044/
+    venue: "Proc. IEEE Int. Conf. Commun. (ICC)"
+    pages: "1–6"
+    location: "Dublin, Ireland"
+    month: Jun
+    year: 2020
+    presenter: true
+    topics: [Symbol-level precoding]
+
+  - key: liu2020symbol
+    title: "Symbol-level precoding design for IRS-assisted MU-MISO systems"
+    authors: ["Rang Liu", "H. Li", "M. Li", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/9120710/
+    venue: "Proc. IEEE Wireless Commun. Netw. Conf. (WCNC)"
+    pages: "1–6"
+    location: "Seoul, Korea (South)"
+    month: May
+    year: 2020
+    presenter: true
+    topics: [RIS, Symbol-level precoding]
+
+  - key: liu2019symbolb
+    title: "Symbol-level precoding design for intelligent reflecting surface assisted multi-user MIMO systems"
+    authors: ["Rang Liu", "H. Li", "M. Li", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/8928065/
+    venue: "Proc. Int. Conf. Wireless Commun. Signal Process. (WCSP)"
+    pages: "1–6"
+    location: "Xi’an, China"
+    month: Oct
+    year: 2019
+    arxiv: "1909.01015"
+    presenter: true
+    topics: [RIS, Symbol-level precoding]
+
+  - key: liu2018hybrid
+    title: "Hybrid beamformer design with low-resolution phase shifters in MU-MISO SWIPT systems"
+    authors: ["Rang Liu", "H. Li", "Y. Guo", "M. Li", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/8555694/
+    venue: "Proc. Int. Conf. Wireless Commun. Signal Process. (WCSP)"
+    pages: "1–6"
+    location: "Hangzhou, China"
+    month: Oct
+    year: 2018
+    presenter: true
+    topics: [Hybrid beamforming]
+
+conferences_coauthor:
+
+  - key: li2026delay
+    title: "Delay-Doppler sensing performance analysis for MIMO-OFDM ISAC systems"
+    authors: ["P. Li", "Rang Liu", "Q. Liu", "M. Li"]
+    url: https://arxiv.org/abs/2609.00559
+    venue: "Proc. IEEE Global Commun. Conf. (GLOBECOM)"
+    location: "Macau S.A.R., China"
+    month: Dec
+    year: 2026
+    arxiv: "2609.00559"
+    topics: [ISAC]
+
+  - key: jiang2026ap
+    title: "AP-specific probing and CRB-aware precoding for multi-bistatic cell-free OFDM-ISAC"
+    authors: ["P. Jiang", "Rang Liu", "Q. Liu", "M. Li"]
+    venue: "Proc. IEEE Global Commun. Conf. (GLOBECOM)"
+    location: "Macau S.A.R., China"
+    month: Dec
+    year: 2026
+    topics: [ISAC, Cell-free]
+
+  - key: bai2026gnn
+    title: "GNN-based distortion-aware beamforming for cell-free massive MIMO with nonlinear PAs"
+    authors: ["J. Bai", "P. Jiang", "Rang Liu", "Q. Liu", "W. Wang", "M. Li"]
+    venue: "Proc. IEEE GLOBECOM Workshops (GC Wkshps)"
+    location: "Macau S.A.R., China"
+    month: Dec
+    year: 2026
+    topics: [Cell-free, Machine learning]
+
+  - key: zhang2026sensing
+    title: "Sensing-oriented time-frequency resource allocation for cooperative OFDM-ISAC networks"
+    authors: ["S. Zhang", "Rang Liu", "Q. Liu", "M. Li"]
+    venue: "Proc. IEEE GLOBECOM Workshops (GC Wkshps)"
+    location: "Macau S.A.R., China"
+    month: Dec
+    year: 2026
+    topics: [ISAC]
+
+  - key: hu2026conditional
+    title: "Conditional diffusion for angle-range-Doppler clutter suppression in MIMO-OFDM ISAC"
+    authors: ["Y. Hu", "Rang Liu", "P. Jiang", "M. Li", "A. L. Swindlehurst"]
+    venue: "Proc. IEEE 1st Annu. Integr. Sens. Commun. Conf. (ISAC)"
+    location: "Lisbon, Portugal"
+    month: Nov
+    day: 18
+    year: 2026
+    presenter: true
+    topics: [ISAC, Machine learning]
+
+  - key: navi2026expected
+    title: "Expected ambiguity function-based waveform optimization for near-field MIMO ISAC"
+    authors: ["A. Navi", "Rang Liu", "R. Schober"]
+    venue: "Proc. IEEE 1st Annu. Integr. Sens. Commun. Conf. (ISAC)"
+    location: "Lisbon, Portugal"
+    month: Nov
+    day: 17
+    year: 2026
+    topics: [ISAC]
+
+  - key: hu2026em
+    title: "Joint EM-BB beamforming design for ISAC systems with reconfigurable antenna arrays"
+    authors: ["J. Hu", "M. Liu", "Rang Liu", "Q. Liu", "M. Li"]
+    url: https://arxiv.org/abs/2610.08461
+    venue: "Proc. IEEE 1st Annu. Integr. Sens. Commun. Conf. (ISAC)"
+    location: "Lisbon, Portugal"
+    month: Nov
+    day: 16
+    year: 2026
+    arxiv: "2610.08461"
+    topics: [ISAC, Reconfigurable antennas]
+
+  - key: zafari2026cordis
+    title: "CORDIS-Track: Tracking-aware coordinated resource allocation for distributed cell-free ISAC"
+    authors: ["M. Zafari", "Rang Liu", "A. L. Swindlehurst"]
+    venue: "Proc. Asilomar Conf. on Signals, Systems, and Computers"
+    location: "Pacific Grove, CA, USA"
+    month: Oct
+    day: 27
+    year: 2026
+    arxiv: "2612.00601"
+    program: https://cmsworkshops.com/Asilomar2026/view_paper.php?PaperNum=1293
+    topics: [ISAC, Cell-free]
+
+  - key: memon2026proactive
+    title: "Proactive clutter mapping for ISAC systems"
+    authors: ["M. B. Memon", "Rang Liu", "A. L. Swindlehurst"]
+    venue: "Proc. Asilomar Conf. on Signals, Systems, and Computers"
+    location: "Pacific Grove, CA, USA"
+    month: Oct
+    day: 26
+    year: 2026
+    program: https://cmsworkshops.com/Asilomar2026/view_paper.php?PaperNum=1383
+    topics: [ISAC]
+
+  - key: ma2026mutual
+    title: "Mutual-coupling-aware electromagnetic and signal processing co-design for pixel antenna arrays"
+    authors: ["P. Ma", "M. Liu", "Rang Liu", "M. Li", "A. L. Swindlehurst"]
+    url: https://ieeexplore.ieee.org/document/11777966/
+    venue: "Proc. International Workshop on Smart Antennas (WSA)"
+    pages: "1–6"
+    location: "Barcelona, Spain"
+    month: Oct
+    year: 2026
+    arxiv: "2610.08550"
+    presenter: true
+    topics: [Reconfigurable antennas]
+
+  - key: liu2026cra
+    title: "CRA-enabled secure ISAC systems with joint EM-BB precoding"
+    authors: ["M. Liu", "M. Li", "Rang Liu", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/11586475
+    venue: "Proc. IEEE Int. Conf. Commun. Workshops (ICC Workshops)"
+    pages: "1–6"
+    location: "Glasgow, UK"
+    month: May
+    year: 2026
+    presenter: true
+    topics: [ISAC, Reconfigurable antennas]
+
+  - key: liu2026dynamic
+    title: "Dynamic dictionary-based OMP for super-resolution sensing in OFDM-ISAC systems"
+    authors: ["H. Liu", "P. Li", "Rang Liu", "Q. Liu", "M. Li"]
+    url: https://ieeexplore.ieee.org/document/11555567
+    venue: "Proc. IEEE Wireless Commun. Netw. Conf. (WCNC)"
+    pages: "1–6"
+    location: "Kuala Lumpur, Malaysia"
+    month: Apr
+    year: 2026
+    topics: [ISAC]
+
+  - key: lv2026message
+    title: "Message passing based parameter estimation in cooperative MIMO-OFDM ISAC systems"
+    authors: ["X. Lv", "Rang Liu", "Y. Chen", "Q. Liu", "M. Li"]
+    url: https://ieeexplore.ieee.org/document/11555486
+    venue: "Proc. IEEE Wireless Commun. Netw. Conf. (WCNC)"
+    pages: "1–6"
+    location: "Kuala Lumpur, Malaysia"
+    month: Apr
+    year: 2026
+    arxiv: "2602.07365"
+    topics: [ISAC]
+
+  - key: lv2025target
+    title: "Target detection in OFDM-ISAC systems: A multipath exploitation approach"
+    authors: ["X. Lv", "Rang Liu", "Q. Liu", "M. Li"]
+    url: https://ieeexplore.ieee.org/document/11432226/
+    venue: "Proc. IEEE Global Commun. Conf. (GLOBECOM)"
+    pages: "2601–2606"
+    location: "Taipei, Taiwan"
+    month: Dec
+    year: 2025
+    arxiv: "2501.07893"
+    topics: [ISAC]
+
+  - key: liu2025tri
+    title: "Tri-hybrid beamforming design with reconfigurable antennas"
+    authors: ["M. Liu", "M. Li", "Rang Liu", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/11431844/
+    venue: "Proc. IEEE Global Commun. Conf. (GLOBECOM)"
+    pages: "563–568"
+    location: "Taipei, Taiwan"
+    month: Dec
+    year: 2025
+    topics: [Reconfigurable antennas, Hybrid beamforming]
+
+  - key: jiang2025dynamic
+    title: "Dynamic graph learning-based positioning for cell-free ISAC systems"
+    authors: ["P. Jiang", "Rang Liu", "Q. Liu", "M. Li"]
+    url: https://ieeexplore.ieee.org/document/11432224/
+    venue: "Proc. IEEE Global Commun. Conf. (GLOBECOM)"
+    pages: "6382–6387"
+    location: "Taipei, Taiwan"
+    month: Dec
+    year: 2025
+    topics: [ISAC, Cell-free, Machine learning]
+
+  - key: li2025impact
+    title: "Impact of insufficient CP on sensing performance in OFDM-ISAC systems"
+    authors: ["P. Li", "Rang Liu", "Q. Liu", "M. Li"]
+    url: https://ieeexplore.ieee.org/document/11431908/
+    venue: "Proc. IEEE Global Commun. Conf. (GLOBECOM)"
+    pages: "5429–5434"
+    location: "Taipei, Taiwan"
+    month: Dec
+    year: 2025
+    arxiv: "2505.01125"
+    topics: [ISAC]
+
+  - key: zafari2025coordinated
+    title: "Coordinated decentralized resource optimization for cell-free ISAC systems"
+    authors: ["M. Zafari", "Rang Liu", "A. L. Swindlehurst"]
+    url: https://ieeexplore.ieee.org/document/11443385/
+    venue: "Proc. Asilomar Conf. on Signals Systems and Computers"
+    pages: "912–917"
+    location: "Pacific Grove, CA, USA"
+    month: Oct
+    year: 2025
+    arxiv: "2508.01044"
+    code: MehdiZD97/distributed-cellfree-isac
+    code_stars: false
+    topics: [ISAC, Cell-free]
+
+  - key: sun2024active
+    title: "Active reconfigurable intelligent surface empowered synthetic aperture radar imaging"
+    authors: ["Y. Sun", "Rang Liu", "Z. Lu", "H. Luo", "M. Li", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/10942691/
+    venue: "Proc. Asilomar Conf. on Signals Systems and Computers"
+    pages: "1575–1580"
+    location: "Pacific Grove, CA, USA"
+    month: Oct
+    year: 2024
+    arxiv: "2409.11728"
+    presenter: true
+    topics: [ISAC, RIS]
+
+  - key: liu2024distortion
+    title: "Distortion-aware beamforming design for MU-MISO systems"
+    authors: ["M. Liu", "M. Li", "Rang Liu", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/10757545/
+    venue: "Proc. IEEE Veh. Technol. Conf. (VTC2024-Fall)"
+    pages: "1–5"
+    location: "Washington, DC, USA"
+    month: Oct
+    year: 2024
+    topics: []
+
+  - key: yu2024active
+    title: "Active RIS empowered secure MISO systems: AN and RIF approaches"
+    authors: ["M. Yu", "J. Chu", "Rang Liu", "P. Li", "M. Li", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/10757472/
+    venue: "Proc. IEEE Veh. Technol. Conf. (VTC2024-Fall)"
+    pages: "1–5"
+    location: "Washington, DC, USA"
+    month: Oct
+    year: 2024
+    topics: [RIS]
+
+  - key: jiang2024model
+    title: "Model-driven deep learning for joint waveform and beamforming design in RIS-ISAC systems"
+    authors: ["P. Jiang", "Rang Liu", "M. Li", "W. Wang", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/10757550/
+    venue: "Proc. IEEE Veh. Technol. Conf. (VTC2024-Fall)"
+    pages: "1–5"
+    location: "Washington, DC, USA"
+    month: Oct
+    year: 2024
+    topics: [ISAC, RIS, Machine learning]
+
+  - key: lu2024ris
+    title: "RIS-based dual-functional access point for energy efficiency in cell-free systems"
+    authors: ["M. Lu", "M. Yu", "Rang Liu", "S. Liu", "M. Li", "W. Wang", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/10757457/
+    venue: "Proc. IEEE Veh. Technol. Conf. (VTC2024-Fall)"
+    pages: "1–5"
+    location: "Washington, DC, USA"
+    month: Oct
+    year: 2024
+    topics: [ISAC, RIS, Cell-free]
+
+  - key: liu2024dynamic
+    title: "A novel dynamic hybrid beamforming design for ELAA systems"
+    authors: ["M. Liu", "M. Li", "Rang Liu", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/10622286/
+    venue: "Proc. IEEE Int. Conf. Commun. (ICC)"
+    pages: "4494–4499"
+    location: "Denver, CO, USA"
+    month: Jun
+    year: 2024
+    presenter: true
+    topics: [Hybrid beamforming]
+
+  - key: li2024low
+    title: "Low-range-sidelobe waveform design for MIMO-OFDM ISAC systems"
+    authors: ["P. Li", "Z. Xiao", "M. Li", "Rang Liu", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/10622269/
+    venue: "Proc. IEEE Int. Conf. Commun. (ICC)"
+    pages: "909–914"
+    location: "Denver, CO, USA"
+    month: Jun
+    year: 2024
+    arxiv: "2305.18847"
+    presenter: true
+    topics: [ISAC]
+
+  - key: jiang2024deep
+    title: "Deep learning for SLP-based ISAC waveform design"
+    authors: ["P. Jiang", "Rang Liu", "M. Li", "Z. Xiao", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/10622743/
+    venue: "Proc. IEEE Int. Conf. Commun. (ICC)"
+    pages: "2270–2275"
+    location: "Denver, CO, USA"
+    month: Jun
+    year: 2024
+    presenter: true
+    topics: [ISAC, Symbol-level precoding, Machine learning]
+
+  - key: nguyen2024exploitation
+    title: "Exploitation of symmetrical non-convexity for symbol-level DFRC signal design"
+    authors: ["L. V. Nguyen", "Rang Liu", "A. L. Swindlehurst"]
+    url: https://ieeexplore.ieee.org/document/10622712/
+    venue: "Proc. IEEE Int. Conf. Commun. (ICC)"
+    pages: "299–304"
+    location: "Denver, CO, USA"
+    month: Jun
+    year: 2024
+    topics: [ISAC, Symbol-level precoding]
+
+  - key: liu2024cooperative
+    title: "Cooperative cell-free ISAC networks: Joint BS mode selection and beamforming design"
+    authors: ["S. Liu", "Rang Liu", "Z. Lu", "M. Li", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/10571110/
+    venue: "Proc. IEEE Wireless Commun. Netw. Conf. (WCNC)"
+    pages: "1–6"
+    location: "Dubai, United Arab Emirates"
+    month: Apr
+    year: 2024
+    arxiv: "2305.10800"
+    topics: [ISAC, Cell-free]
+
+  - key: zheng2024end
+    title: "End-to-end learning for SLP-based ISAC systems"
+    authors: ["Y. Zheng", "Rang Liu", "M. Li", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/10571266/
+    venue: "Proc. IEEE Wireless Commun. Netw. Conf. (WCNC)"
+    pages: "1–6"
+    location: "Dubai, United Arab Emirates"
+    month: Apr
+    year: 2024
+    arxiv: "2401.05663"
+    topics: [ISAC, Symbol-level precoding, Machine learning]
+
+  - key: yang2024practical
+    title: "A practical beamforming design for active RIS-assisted MU-MISO systems"
+    authors: ["Y. Yang", "Z. Lu", "M. Li", "Rang Liu", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/10571145/
+    venue: "Proc. IEEE Wireless Commun. Netw. Conf. (WCNC)"
+    pages: "1–6"
+    location: "Dubai, United Arab Emirates"
+    month: Apr
+    year: 2024
+    arxiv: "2401.03873"
+    topics: [RIS]
+
+  - key: zhang2023distributed
+    title: "Distributed DRL-based beamforming design for RIS-assisted multi-cell systems"
+    authors: ["H. Zhang", "S. Liu", "Rang Liu", "M. Li", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/10436881/
+    venue: "Proc. IEEE Global Commun. Conf. (GLOBECOM)"
+    pages: "4829–4834"
+    location: "Kuala Lumpur, Malaysia"
+    month: Dec
+    year: 2023
+    presenter: true
+    topics: [RIS, Machine learning]
+
+  - key: yang2023channel
+    title: "Channel estimation and pilot allocation for practical RIS-aided wideband OFDMA systems"
+    authors: ["W. Yang", "Rang Liu", "W. Cai", "M. Li", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/10279798/
+    venue: "Proc. IEEE Int. Conf. Commun. (ICC)"
+    pages: "4347–4352"
+    location: "Rome, Italy"
+    month: May
+    year: 2023
+    topics: [RIS]
+
+  - key: xiao2022beamforming
+    title: "Joint beamforming design in DFRC systems for wideband sensing and OFDM communications"
+    authors: ["Z. Xiao", "Rang Liu", "M. Li", "Y. Liu", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/10001164/
+    venue: "Proc. IEEE Global Commun. Conf. (GLOBECOM)"
+    pages: "1631–1636"
+    location: "Rio de Janeiro, Brazil"
+    month: Dec
+    year: 2022
+    arxiv: "2208.03055"
+    topics: [ISAC]
+
+  - key: chu2022transmit
+    title: "Joint transmit beamforming design for secure communication and radar coexistence systems"
+    authors: ["J. Chu", "Rang Liu", "Y. Liu", "M. Li", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/9771662/
+    venue: "Proc. IEEE Wireless Commun. Netw. Conf. Workshops (WCNCW)"
+    pages: "205–209"
+    location: "Austin, TX, USA"
+    month: Apr
+    year: 2022
+    topics: [ISAC]
+
+  - key: ma2022reflection
+    title: "Reflection and relay dual-functional RIS assisted MU-MISO systems"
+    authors: ["Y. Ma", "Rang Liu", "M. Li", "Y. Liu", "Q. Wu", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/9771713/
+    venue: "Proc. IEEE Wireless Commun. Netw. Conf. Workshops (WCNCW)"
+    pages: "387–392"
+    location: "Austin, TX, USA"
+    month: Apr
+    year: 2022
+    arxiv: "2107.11579"
+    topics: [ISAC, RIS]
+
+  - key: xiao2021low
+    title: "Low-complexity grouped symbol-level precoding for MU-MISO systems"
+    authors: ["Z. Xiao", "Rang Liu", "Y. Liu", "M. Li", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/9685319/
+    venue: "Proc. IEEE Global Commun. Conf. (GLOBECOM)"
+    pages: "1–6"
+    location: "Madrid, Spain"
+    month: Dec
+    year: 2021
+    topics: [Symbol-level precoding]
+
+  - key: cai2021beamforming
+    title: "Joint beamforming designs for intelligent omni surface assisted wireless communication systems"
+    authors: ["W. Cai", "Rang Liu", "Y. Liu", "M. Li", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/9685199/
+    venue: "Proc. IEEE Global Commun. Conf. (GLOBECOM)"
+    pages: "1–6"
+    location: "Madrid, Spain"
+    month: Dec
+    year: 2021
+    topics: [RIS]
+
+  - key: ni2021hybrid
+    title: "Hybrid analog-digital beamforming in cooperative mmWave MIMO systems"
+    authors: ["P. Ni", "Rang Liu", "M. Li", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/9685913/
+    venue: "Proc. IEEE Global Commun. Conf. (GLOBECOM)"
+    pages: "1–6"
+    location: "Madrid, Spain"
+    month: Dec
+    year: 2021
+    topics: [Hybrid beamforming]
+
+  - key: zhu2021design
+    title: "Joint design of hybrid and reflection beamforming for RIS-aided mmWave MIMO communications"
+    authors: ["Q. Zhu", "Rang Liu", "Y. Liu", "M. Li", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/9682008/
+    venue: "Proc. IEEE GLOBECOM Workshops (GC Wkshps)"
+    pages: "1–6"
+    location: "Madrid, Spain"
+    month: Dec
+    year: 2021
+    topics: [RIS]
+
+  - key: chu2021aided
+    title: "AN-aided secure beamforming design for dual-functional radar-communication systems"
+    authors: ["J. Chu", "Rang Liu", "Y. Liu", "M. Li", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/9538912/
+    venue: "Proc. IEEE/CIC Int. Conf. Commun. China (ICCC Workshops)"
+    pages: "54–59"
+    location: "Xiamen, China"
+    month: Jul
+    year: 2021
+    presenter: true
+    topics: [ISAC]
+
+  - key: liu2021bs
+    title: "BS-RIS-user association and beamforming designs for RIS-aided cellular networks"
+    authors: ["S. Liu", "P. Ni", "Rang Liu", "Y. Liu", "M. Li", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/9580193
+    venue: "Proc. IEEE/CIC Int. Conf. Commun. China (ICCC)"
+    pages: "563–568"
+    location: "Xiamen, China"
+    month: Jul
+    year: 2021
+    arxiv: "2106.14197"
+    presenter: true
+    topics: [RIS]
+
+  - key: zhu2021hybrid
+    title: "Hybrid beamforming and passive reflection design for RIS-assisted mmWave MIMO systems"
+    authors: ["Q. Zhu", "H. Li", "Rang Liu", "M. Li", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/9473829/
+    venue: "Proc. IEEE Int. Conf. Commun. Workshops (ICC Workshops)"
+    pages: "1–6"
+    location: "Montreal, Canada"
+    month: Jun
+    year: 2021
+    topics: [RIS, Hybrid beamforming]
+
+  - key: cai2021intelligent
+    title: "Intelligent reflecting surface assisted multi-cell multi-band wireless networks"
+    authors: ["W. Cai", "Rang Liu", "Y. Liu", "M. Li", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/9417342/
+    venue: "Proc. IEEE Wireless Commun. Netw. Conf. (WCNC)"
+    pages: "1–6"
+    location: "Nanjing, China"
+    month: Apr
+    year: 2021
+    arxiv: "2101.01382"
+    topics: [RIS]
+
+  - key: bo2020deep
+    title: "Deep learning based low-resolution hybrid precoding design for mmWave MISO systems"
+    authors: ["Z. Bo", "Rang Liu", "Y. Guo", "M. Li", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/9367486/
+    venue: "Proc. IEEE GLOBECOM Workshops (GC Wkshps)"
+    pages: "1–6"
+    location: "Taipei, Taiwan"
+    month: Dec
+    year: 2020
+    topics: [Hybrid beamforming, Machine learning]
+
+  - key: li2020precoder
+    title: "Precoder design for dynamically sub-connected hybrid architecture in MU-MISO-OFDM systems"
+    authors: ["H. Li", "Rang Liu", "Z. Wang", "M. Li", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/9348551/
+    venue: "Proc. IEEE Veh. Technol. Conf. (VTC2020-Fall)"
+    pages: "1–5"
+    location: "Victoria, Canada"
+    month: Dec
+    year: 2020
+    topics: [Hybrid beamforming]
+
+  - key: wang2020hybrid
+    title: "Hybrid beamforming design for C-RAN based mmWave cell-free systems"
+    authors: ["Z. Wang", "Rang Liu", "H. Li", "M. Li", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/9348506/
+    venue: "Proc. IEEE Veh. Technol. Conf. (VTC2020-Fall)"
+    pages: "1–5"
+    location: "Victoria, Canada"
+    month: Dec
+    year: 2020
+    topics: [Hybrid beamforming, Cell-free]
+
+  - key: li2020irs
+    title: "IRS-enhanced wideband MU-MISO-OFDM communication systems"
+    authors: ["H. Li", "Rang Liu", "M. Li", "Q. Liu", "X. Li"]
+    url: https://ieeexplore.ieee.org/document/9120639/
+    venue: "Proc. IEEE Wireless Commun. Netw. Conf. (WCNC)"
+    pages: "1–6"
+    location: "Seoul, Korea (South)"
+    month: May
+    year: 2020
+    arxiv: "1909.11314"
+    topics: [RIS]
+
+  - key: li2019fp
+    title: "FP-based hybrid precoding with dynamic subarrays and low-resolution PSs"
+    authors: ["H. Li", "Rang Liu", "M. Li", "Q. Liu"]
+    url: https://ieeexplore.ieee.org/document/8928111/
+    venue: "Proc. Int. Conf. Wireless Commun. Signal Process. (WCSP)"
+    pages: "1–6"
+    location: "Xi’an, China"
+    month: Oct
+    year: 2019
+    topics: [Hybrid beamforming]

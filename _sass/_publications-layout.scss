@@ -1,24 +1,22 @@
 /* Keep citation numbering native so selection, copying, and assistive
    technology see the same bibliography as a sighted reader. */
 .page__content .bibliography {
-  > h2 {
+  h2 {
     margin: 2.25rem 0 0.6rem;
     padding-bottom: 0.45rem;
     border-bottom: 1px solid $border-color;
   }
 
-  > .publication-note {
+  .publication-note {
     margin: 0.4rem 0 0;
     font-size: 0.875rem;
     color: $dark-gray;
   }
 
-  > :first-child + h2 { margin-top: 1.25rem; }
-  > h2 + h3 { margin-top: 0.85rem; }
-  > h3 { margin-bottom: 0.35rem; }
+  > .publication-note + section h2 { margin-top: 1.25rem; }
+  h3 { margin: 1.25rem 0 0.35rem; }
 
-  > ol,
-  > ul {
+  .pub-list {
     max-width: 86ch;
     padding-inline-start: 1.9em;
     margin: 0;
@@ -28,6 +26,7 @@
       padding: 0.6rem 0 0.6rem 0.22em;
       line-height: 1.6;
       overflow-wrap: anywhere;
+      scroll-margin-top: calc(var(--masthead-height, 0px) + var(--subnav-height, 0px) + 1rem);
     }
 
     > li + li { border-top: 1px solid $border-color; }
@@ -38,11 +37,148 @@
       font-variant-numeric: tabular-nums;
     }
 
-    p { margin: 0; }
     a:not(.pub-badge) { text-underline-offset: 0.13em; }
   }
 
+  [hidden] { display: none; }
+
   @media print {
     li { break-inside: avoid; }
+    .pub-bibtex { display: none; }
   }
+}
+
+.pub-link {
+  background: #e8eef7;
+  color: $link-color;
+
+  &:hover { background: #d7e1ef; }
+}
+
+.pub-bibtex {
+  display: inline;
+
+  summary {
+    display: inline-block;
+    cursor: pointer;
+    list-style: none;
+    &::-webkit-details-marker { display: none; }
+  }
+
+  &[open] { display: block; margin-top: 0.4rem; }
+  &[open] summary { margin-left: 0; }
+}
+
+.pub-bibtex-body {
+  position: relative;
+  margin-top: 0.4rem;
+
+  pre {
+    margin: 0;
+    padding: 0.75rem 4.5rem 0.75rem 0.85rem;
+    border: 1px solid #d7e1ef;
+    border-radius: 6px;
+    background: #f5f8fc;
+    font-family: $monospace;
+    font-size: 0.8125rem;
+    line-height: 1.5;
+    white-space: pre-wrap;
+  }
+}
+
+.pub-bibtex-copy,
+.pub-filter button {
+  border: 1px solid #c5d2e3;
+  border-radius: 999px;
+  background: white;
+  color: $text-color;
+  font-family: inherit;
+  font-size: 0.8125rem;
+  line-height: 1.4;
+  cursor: pointer;
+
+  &:hover { background: #e8eef7; }
+}
+
+.pub-bibtex-copy {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  padding: 0.2rem 0.65rem;
+}
+
+.pub-filter {
+  margin: 0 0 0.75rem;
+  padding: 0;
+  border: 0;
+  background: none;
+
+  &[hidden] { display: none; }
+
+  .pub-filter-row {
+    display: flex;
+    gap: 0.5rem;
+  }
+
+  input,
+  select {
+    height: 44px;
+    margin: 0;
+    padding: 0 0.75rem;
+    border: 1px solid #c5d2e3;
+    border-radius: 6px;
+    background-color: white;
+    box-shadow: none;
+    color: $text-color;
+    font-family: inherit;
+    font-size: 1rem;
+  }
+
+  input { flex: 1 1 auto; min-width: 0; }
+  select { flex: 0 0 auto; width: auto; }
+
+  .pub-filter-topics {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-top: 0.6rem;
+  }
+
+  button {
+    margin: 0;
+    padding: 0.3rem 0.75rem;
+
+    &[aria-pressed="true"] {
+      border-color: $link-color;
+      background: $link-color;
+      color: white;
+    }
+
+    &[hidden] { display: none; }
+  }
+
+  .pub-filter-status {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    min-height: 1.9rem;
+    margin: 0.5rem 0 0;
+    color: $dark-gray;
+    font-size: 0.875rem;
+  }
+
+  @media (pointer: coarse) {
+    button { min-height: 36px; }
+  }
+
+  @media print { display: none; }
+}
+
+.pub-filter input:focus-visible,
+.pub-filter select:focus-visible,
+.pub-filter button:focus-visible,
+.pub-bibtex summary:focus-visible,
+.pub-bibtex-copy:focus-visible {
+  outline: 3px solid rgba($link-color, 0.7);
+  outline-offset: 2px;
 }

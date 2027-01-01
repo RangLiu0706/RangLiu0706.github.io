@@ -1,0 +1,33 @@
+<ol class="pub-list">
+{%- for p in include.items -%}
+  {%- capture authors -%}
+    {%- for a in p.authors -%}
+      {%- if forloop.last and forloop.length > 2 -%}, and {% elsif forloop.last and forloop.length == 2 %} and {% elsif forloop.first == false -%}, {% endif -%}
+      {{- a | replace: "Rang Liu", "<strong>Rang Liu</strong>" -}}
+    {%- endfor -%}
+  {%- endcapture -%}
+  {%- capture date -%}
+    {%- if p.month -%}{{ p.month }}{% unless p.month == "May" %}.{% endunless %} {% if p.day %}{{ p.day }}, {% endif %}{%- endif -%}{{ p.year }}
+  {%- endcapture -%}
+  {%- assign title_url = p.url -%}
+  {%- if title_url == nil and p.venue == nil and p.arxiv -%}{%- assign title_url = p.arxiv | prepend: "https://arxiv.org/abs/" -%}{%- endif -%}
+  <li id="{{ p.key }}" data-year="{{ p.year }}" data-topics="{{ p.topics | join: '|' }}"{% if p.code %} data-code{% endif %}{% if p.highly_cited %} data-cited{% endif %}>
+    <span class="pub-citation">{{ authors }}, “{% if title_url %}<a href="{{ title_url }}">{{ p.title | escape }}</a>{% else %}{{ p.title | escape }}{% endif %},”
+    {%- if p.venue == nil %} <em>arXiv preprint{% if p.arxiv %} arXiv:{{ p.arxiv }}{% endif %}</em>
+    {%- elsif p.volume %} <em>{{ p.venue }}</em>, vol. {{ p.volume }}{% if p.number %}, no. {{ p.number }}{% endif %}
+    {%- elsif p.publisher %} in {% if p.venue_url %}<a href="{{ p.venue_url }}"><em>{{ p.venue }}</em></a>{% else %}<em>{{ p.venue }}</em>{% endif %}{% if p.editor %}, edited by {{ p.editor }}{% endif %}, {{ p.address }}: {{ p.publisher }}{% if p.chapter %}, ch. {{ p.chapter }}{% endif %}
+    {%- else %} in <em>{{ p.venue }}</em>{% if p.location %}, {{ p.location }}{% endif %}
+    {%- endif -%}
+    {%- if p.pages %}, pp. {{ p.pages }}{% endif %}, {{ date }}{% if p.note %}, {{ p.note }}{% if p.note_venue %} <em>{{ p.note_venue }}</em>{% endif %}{% endif %}{% unless p.note_venue %}.{% endunless %}</span>
+    <span class="pub-actions">
+      {%- if p.arxiv and p.venue %}<a class="pub-badge pub-link" href="https://arxiv.org/abs/{{ p.arxiv }}" aria-label="arXiv version of {{ p.title | escape }}">arXiv</a>{% endif -%}
+      {%- if p.publisher_link %}<a class="pub-badge pub-link" href="{{ p.publisher_link }}">{{ p.publisher_label }}</a>{% endif -%}
+      {%- if p.program %}<a class="pub-badge pub-link" href="{{ p.program }}">Program</a>{% endif -%}
+      {%- if p.code %}{% include publication-code.html repo=p.code stars=p.code_stars %}{% endif -%}
+      {%- if p.highly_cited %}<span class="pub-badge pub-highly-cited"><i class="fas fa-trophy" aria-hidden="true"></i> Highly Cited</span>{% endif -%}
+      {%- if p.presenter %}<span class="pub-badge pub-presenter" title="Presented by Rang Liu"><i class="fas fa-microphone" aria-hidden="true"></i> Presenter</span>{% endif -%}
+      <details class="pub-bibtex"><summary class="pub-badge pub-link" aria-label="BibTeX for {{ p.title | escape }}">BibTeX</summary>{% include publication-bibtex.html p=p %}</details>
+    </span>
+  </li>
+{%- endfor -%}
+</ol>

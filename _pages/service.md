@@ -3,6 +3,7 @@ layout: default
 title: "Service & Talks"
 permalink: /service/
 sidebar: true
+description: "Editorial service, conference organization, tutorials, and invited talks by Rang Liu in wireless communications and signal processing."
 ---
 
 <h1 class="interior-title">Service &amp; Talks</h1>
@@ -43,9 +44,9 @@ sidebar: true
   IEEE Wireless Communications and Networking Conference (WCNC), Panama City, Panama, 2027.
 - **Workshop on Intelligent Surfaces and Analog Computing (ISAC)**<br>
   IEEE Global Communications Conference Workshops (GLOBECOM Workshops), Macau S.A.R., China, 2026.
-- **W8 Workshop on Reconfigurable Multi-Functional Intelligent and Holographic Surfaces for 6G**<br>
+- **Workshop on Reconfigurable Multi-Functional Intelligent and Holographic Surfaces for 6G**<br>
   IEEE Vehicular Technology Conference (VTC2026-Fall), Boston, MA, USA, 2026.
-- **WS-10 Workshop on Building Trust in 6G: Architectures, Algorithms, and Testbeds**<br>
+- **Workshop on Building Trust in 6G: Architectures, Algorithms, and Testbeds**<br>
   IEEE International Conference on Communications (ICC), Glasgow, Scotland, UK, 2026.
 {: .organization-records}
 
@@ -94,7 +95,7 @@ sidebar: true
 - Mar. 13, 2024
 
   [Joint Waveform and Beamforming Design for RIS-Aided ISAC Systems](https://rc.signalprocessingsociety.org/education/webinars/spsweb24007)<br>
-  IEEE Signal Processing Society Webinar. [Video](https://drive.google.com/file/d/18s4gF51hxSQIrkyjua2B9HT15ZJNLcc2/view?usp=drive_link) · [Slides](/RIS-ISAC.pdf)
+  IEEE Signal Processing Society Webinar. [Video](https://rc.signalprocessingsociety.org/education/webinars/spsweb24007) · [Slides](/RIS-ISAC.pdf)
 {: .dated-records role="list"}
 
 <h2 id="journal-reviewing" data-expand-details="journal-reviewing-list"><i class="fas fa-clipboard-check section-icon" aria-hidden="true"></i> Journal Reviewing</h2>

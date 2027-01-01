@@ -1,0 +1,43 @@
+{%- assign p = include.p -%}
+{%- if p.venue == nil -%}{%- assign kind = "misc" -%}
+{%- elsif p.volume -%}{%- assign kind = "article" -%}
+{%- elsif p.publisher -%}{%- assign kind = "incollection" -%}
+{%- else -%}{%- assign kind = "inproceedings" -%}{%- endif -%}
+<div class="pub-bibtex-body"><button type="button" class="pub-bibtex-copy">Copy</button><pre tabindex="0">@{{ kind }}{{ "{" }}{{ p.key }},
+  author    = {{ "{" }}{{ p.authors | join: " and " | replace: "*", "" }}},
+  title     = {{ "{" }}{{ "{" }}{{ p.title | replace: "–", "--" | escape }}}},
+{%- if kind == "article" %}
+  journal   = {{ "{" }}{{ p.venue | escape }}},
+  volume    = {{ "{" }}{{ p.volume }}},
+{%- if p.number %}
+  number    = {{ "{" }}{{ p.number }}},
+{%- endif -%}
+{%- elsif p.venue %}
+  booktitle = {{ "{" }}{{ p.venue | escape }}},
+{%- endif -%}
+{%- if p.editor %}
+  editor    = {{ "{" }}{{ p.editor }}},
+{%- endif -%}
+{%- if p.publisher %}
+  publisher = {{ "{" }}{{ p.publisher }}},
+{%- endif -%}
+{%- if p.address or p.location %}
+  address   = {{ "{" }}{{ p.address | default: p.location }}},
+{%- endif -%}
+{%- if p.chapter %}
+  chapter   = {{ "{" }}{{ p.chapter }}},
+{%- endif -%}
+{%- if p.pages %}
+  pages     = {{ "{" }}{{ p.pages | replace: "–", "--" }}},
+{%- endif -%}
+{%- if kind == "misc" and p.arxiv == nil %}
+  note      = {arXiv preprint, {{ p.note | default: "to appear" }}},
+{%- elsif kind == "misc" %}
+  eprint    = {{ "{" }}{{ p.arxiv }}},
+  archivePrefix = {arXiv},
+{%- endif -%}
+{%- if p.month %}
+  month     = {{ p.month | downcase }},
+{%- endif %}
+  year      = {{ "{" }}{{ p.year }}}
+}</pre></div>

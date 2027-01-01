@@ -11,11 +11,16 @@
       src="{{ author.avatar | relative_url }}"
       class="author__avatar"
       alt="{{ author.name }}"
+      width="480"
+      height="616"
     >
   </div>
 
   <div class="author__content">
     <h3 class="author__name">{{ author.name }}</h3>
+    {% if author.position %}
+      <p class="author__position">{{ author.position }}</p>
+    {% endif %}
     {% if author.bio %}
       <p class="author__bio">{{ author.bio }}</p>
     {% endif %}
@@ -23,13 +28,6 @@
 
   <div class="author__urls-wrapper">
     <ul class="author__urls social-icons">
-      {% if site.description %}
-        <li class="author__description">
-          <div>
-            {{ site.description }}
-          </div>
-        </li>
-      {% endif %}
       {% if author.location %}
         <li><i class="fa fa-fw fa-map-marker"></i> {{ author.location }}</li>
       {% endif %}
@@ -44,16 +42,12 @@
         </li>
       {% endif %}
       {% if author.email %}
-        <li>
+        <li class="copy-email">
           <a href="mailto:{{ author.email }}">
             <i class="fas fa-fw fa-envelope"></i> Email
           </a>
-        </li>
-        <!-- Copy-to-Clipboard 邮箱按钮 -->
-        <li class="copy-email">
-          <button type="button" id="copy-email-btn" data-email="{{ author.email }}" aria-describedby="copy-email-status">
-            <i class="fas fa-fw fa-envelope" aria-hidden="true"></i>
-            <span class="copy-email-label">Copy Email</span>
+          <button type="button" id="copy-email-btn" data-email="{{ author.email }}" title="Copy email address" aria-describedby="copy-email-status">
+            <span class="copy-email-label">Copy</span><span class="visually-hidden"> email address</span>
           </button>
           <span id="copy-email-status" class="copy-email-status" role="status" aria-live="polite" aria-atomic="true"></span>
         </li>

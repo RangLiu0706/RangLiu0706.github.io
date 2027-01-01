@@ -3,6 +3,7 @@ layout: default
 title: "Profile"
 permalink: /profile/
 sidebar: true
+description: "Education, academic positions, and honors of Rang Liu, Humboldt Postdoctoral Research Fellow at FAU Erlangen-Nürnberg."
 ---
 
 <h1 class="interior-title">Profile</h1>
@@ -17,10 +18,11 @@ sidebar: true
 
 <h2 id="education"><i class="fas fa-graduation-cap section-icon" aria-hidden="true"></i> Education</h2>
 
-- Sep. 2020–Sep. 2023
+- Sep. 2018–Sep. 2023
 
   **Ph.D. in Information and Communication Engineering**<br>
-  Dalian University of Technology · [Download Ph.D. Dissertation](/RangLiu_PhD_Dissertation.pdf)
+  Dalian University of Technology, advised by Prof. Ming Li<br>
+  Dissertation: [*Symbol-Level Precoding for Next-Generation Wireless Communications*](/RangLiu_PhD_Dissertation.pdf) (in Chinese, PDF, 15 MB)
 
 - Sep. 2014–Jun. 2018
 
@@ -33,19 +35,19 @@ sidebar: true
 - Apr. 2026–Present
 
   **Humboldt Postdoctoral Research Fellow**<br>
-  Friedrich-Alexander University Erlangen-Nürnberg (FAU)
+  Institute for Digital Communications, Friedrich-Alexander University Erlangen-Nürnberg (FAU), with Prof. Robert Schober
 
 - Sep. 2023–Mar. 2026
 
   **Postdoctoral Scholar**<br>
-  University of California, Irvine
+  Department of Electrical Engineering and Computer Science, University of California, Irvine, with Prof. A. Lee Swindlehurst
 {: .dated-records role="list"}
 
 <h2 id="honors-awards"><i class="fas fa-trophy section-icon" aria-hidden="true"></i> Honors &amp; Awards</h2>
 
 - 2024, 2025, 2026
 
-  Named to the Stanford University/Elsevier list of the World's Top 2% Scientists.
+  World's Top 2% Scientists, Stanford University/Elsevier.
 
 - Sep. 2026
 

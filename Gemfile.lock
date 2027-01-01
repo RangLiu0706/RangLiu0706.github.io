@@ -285,7 +285,6 @@ PLATFORMS
 DEPENDENCIES
   github-pages
   hawkins
-  jekyll-feed
   jekyll-sitemap
   tzinfo-data
   webrick (~> 1.7)

@@ -13,92 +13,29 @@
 @import "vendor/breakpoint/breakpoint"; // media query mixins
 @import "variables";
 @import "mixins";
-@import "vendor/susy/susy";
 
 @import "reset";
 @import "base";
 
 @import "utilities";
-@import "animations";
 @import "tables";
-@import "buttons";
-@import "notices";
 @import "masthead";
 @import "navigation";
-@import "footer";
-@import "syntax";
 
 @import "forms";
 
 @import "page";
-@import "archive";
 @import "sidebar";
 
 @import "vendor/font-awesome/fontawesome";
 @import "vendor/font-awesome/solid";
 @import "vendor/font-awesome/brands";
-@import "vendor/magnific-popup/magnific-popup";
 @import "print";
 
 
 /* ══════════════════════════════════════════
    Custom Styles
    ══════════════════════════════════════════ */
-
-/* --- Paper box (publications with images) --- */
-.paper-box {
-  display: flex;
-  justify-content: left;
-  align-items: center;
-  flex-direction: row;
-  flex-wrap: wrap;
-  border-bottom: 1px #efefef solid;
-  padding: 2em 0;
-
-  .paper-box-image {
-    justify-content: center;
-    display: flex;
-    width: 100%;
-    order: 2;
-    img {
-      max-width: 400px;
-      box-shadow: 3px 3px 6px #888;
-      object-fit: cover;
-    }
-  }
-
-  .paper-box-text {
-    max-width: 100%;
-    order: 1;
-  }
-
-  @include breakpoint($medium) {
-    .paper-box-image {
-      justify-content: left;
-      min-width: 200px;
-      max-width: 40%;
-      order: 1;
-    }
-    .paper-box-text {
-      justify-content: left;
-      padding-left: 2em;
-      max-width: 60%;
-      order: 2;
-    }
-  }
-}
-
-/* --- Badge (generic) --- */
-.badge {
-  padding-left: 1rem;
-  padding-right: 1rem;
-  position: absolute;
-  margin-top: .5em;
-  margin-left: -.5em;
-  color: white;
-  background-color: #00369f;
-  font-size: .8em;
-}
 
 /* --- Top navigation --- */
 .masthead__menu-item a {
@@ -213,7 +150,8 @@
     font-size: 1.5rem;
   }
 
-  > :first-child {
+  > :first-child,
+  > .visually-hidden:first-child + h2 {
     margin-top: 0;
   }
 
@@ -405,13 +343,19 @@
   }
 }
 
-/* --- Sidebar Copy Email button --- */
+/* --- Sidebar email link and copy button --- */
 .copy-email {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  column-gap: 0.35rem;
+
   #copy-email-btn {
     background: none;
-    border: 1px solid $primary-color;
-    padding: 0.25em 0.75em;
-    min-height: 32px;
+    border: 1px solid #c5d2e3;
+    color: $text-color;
+    padding: 0.1em 0.6em;
+    min-height: 28px;
     width: auto;
     border-radius: 4px;
     font-size: 0.875rem;
@@ -603,10 +547,58 @@
   gap: 0.75rem;
 
   article {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
     border: 1px solid $border-color;
     border-radius: 8px;
     padding: 1rem 1.125rem;
     min-width: 0;
+  }
+}
+
+.research-body { flex: 1 1 auto; min-width: 0; }
+.page__content .research-more { margin-top: 0.75rem; }
+
+/* Paper figures next to each research topic */
+.research-figure {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 230px;
+  height: 180px;
+
+  img {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 100%;
+  }
+
+  &:focus-visible {
+    outline: 3px solid rgba($link-color, 0.7);
+    outline-offset: 3px;
+  }
+}
+
+.page__content .research-credit {
+  margin: 0.6rem 0 0;
+  color: $dark-gray;
+  font-size: 0.8125rem;
+}
+
+@media (max-width: 47.99em) {
+  .research-highlights article {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.75rem;
+  }
+
+  .research-figure {
+    flex: none;
+    height: auto;
+    img { max-height: 220px; }
   }
 }
 
@@ -721,25 +713,7 @@
 }
 
 .pub-code-stars {
-  display: inline-flex;
-  align-items: center;
-  gap: 0;
-
-  &[hidden] {
-    display: none;
-  }
-
-  img {
-    display: block;
-    width: auto;
-    height: 1.65em;
-    max-width: none;
-    margin: 0 -0.25em 0 0;
-  }
-}
-
-.page__content a.pub-code:hover img {
-  box-shadow: none;
+  font-variant-numeric: tabular-nums;
 }
 
 .pub-code:focus-visible {

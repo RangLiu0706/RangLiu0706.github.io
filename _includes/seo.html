@@ -11,7 +11,7 @@
 {% if page.title and page.title != "Home" %}
   <title>{{ page.title }} | {{ site.title }}</title>
 {% else %}
-  <title>{{ site.title }} - Homepage</title>
+  <title>{{ site.title }} | ISAC, RIS &amp; MIMO Signal Processing | FAU</title>
 {% endif %}
 
 {% assign seo_description = page.description | default: page.excerpt | default: site.description %}
@@ -42,8 +42,47 @@
   <meta property="og:url" content="{{ page.url | prepend: seo_url | replace: "/index.html", "/" }}">
 {% endif %}
 
-{% if page.excerpt %}
-  <meta property="og:description" content="{{ seo_description }}">
+{% if seo_description %}
+  <meta name="description" content="{{ seo_description | strip }}">
+  <meta property="og:description" content="{{ seo_description | strip }}">
+{% endif %}
+
+{% assign seo_image = site.author.avatar | prepend: "/" | prepend: seo_url %}
+<meta property="og:type" content="{% if page.url == '/' %}profile{% else %}website{% endif %}">
+<meta property="og:image" content="{{ seo_image }}">
+<meta property="og:image:width" content="480">
+<meta property="og:image:height" content="616">
+<meta property="og:image:alt" content="Portrait of {{ site.author.name }}">
+<meta name="twitter:card" content="summary">
+
+{% if page.url == "/" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": {{ site.author.name | jsonify }},
+  "url": {{ seo_url | append: "/" | jsonify }},
+  "image": {{ seo_image | jsonify }},
+  "jobTitle": {{ site.author.position | jsonify }},
+  "description": {{ site.description | jsonify }},
+  "worksFor": {
+    "@type": "CollegeOrUniversity",
+    "name": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+    "url": "https://www.fau.eu/"
+  },
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Dalian University of Technology"
+  },
+  "knowsAbout": ["Integrated sensing and communication", "Reconfigurable intelligent surfaces", "Reconfigurable antennas", "Massive MIMO", "Signal processing", "Optimization"],
+  "sameAs": [
+    {{ site.author.googlescholar | jsonify }},
+    {{ site.author.researchgate | jsonify }},
+    {{ "https://github.com/" | append: site.author.github | jsonify }},
+    {{ "https://www.linkedin.com/in/" | append: site.author.linkedin | jsonify }}
+  ]
+}
+</script>
 {% endif %}
 
 {% if site.twitter.username %}

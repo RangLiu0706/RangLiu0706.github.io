@@ -1,0 +1,87 @@
+---
+layout: default
+title: "Publications"
+permalink: /publications/
+sidebar: true
+description: "Journal articles, conference papers, book chapters, and preprints by Rang Liu on integrated sensing and communication (ISAC), reconfigurable intelligent surfaces, symbol-level precoding, and MIMO signal processing, with open-source code."
+---
+{%- assign pubs = site.data.publications -%}
+{%- assign all_pubs = pubs.preprints | concat: pubs.books | concat: pubs.journals_first | concat: pubs.journals_corresponding | concat: pubs.journals_coauthor | concat: pubs.conferences_first | concat: pubs.conferences_coauthor -%}
+{%- assign years = all_pubs | map: "year" | uniq | sort | reverse -%}
+{%- assign topics = "ISAC,RIS,Symbol-level precoding,Reconfigurable antennas,Hybrid beamforming,Cell-free,Machine learning" | split: "," %}
+
+<h1 class="interior-title">Publications</h1>
+
+<nav class="subnav" aria-label="Publication categories">
+  <ul>
+    <li><a href="#preprints" target="_self"><i class="fas fa-edit nav-icon" aria-hidden="true"></i> Preprints</a></li>
+    <li><a href="#book-chapters" target="_self"><i class="fas fa-book nav-icon" aria-hidden="true"></i> Book Chapters</a></li>
+    <li><a href="#journal-lead" target="_self"><i class="fas fa-file-alt nav-icon" aria-hidden="true"></i> Journals (Lead)</a></li>
+    <li><a href="#journal-coauthor" target="_self"><i class="fas fa-users nav-icon" aria-hidden="true"></i> Journals (Co-author)</a></li>
+    <li><a href="#conferences" target="_self"><i class="fas fa-microphone nav-icon" aria-hidden="true"></i> Conferences</a></li>
+  </ul>
+</nav>
+
+<form id="pub-filter" class="pub-filter" role="search" aria-label="Filter publications" hidden>
+  <div class="pub-filter-row">
+    <input type="search" id="pub-search" placeholder="Search title, author, or venue" aria-label="Search publications" autocomplete="off">
+    <select id="pub-year" aria-label="Publication year">
+      <option value="">All years</option>
+      {%- for year in years %}
+      <option value="{{ year }}">{{ year }}</option>
+      {%- endfor %}
+    </select>
+  </div>
+  <div class="pub-filter-topics" role="group" aria-label="Filter by topic or feature">
+    {%- for topic in topics %}
+    <button type="button" data-topic="{{ topic }}" aria-pressed="false">{{ topic }}</button>
+    {%- endfor %}
+    <button type="button" data-flag="code" aria-pressed="false">With code</button>
+    <button type="button" data-flag="cited" aria-pressed="false">Highly cited</button>
+  </div>
+  <p class="pub-filter-status"><span id="pub-count" role="status">{{ all_pubs | size }} publications</span> <button type="button" id="pub-reset" hidden>Clear filters</button></p>
+</form>
+
+<div class="bibliography">
+  <p class="publication-note">* Corresponding author.</p>
+
+  <section data-pub-group>
+    <h2 id="preprints"><i class="fas fa-edit section-icon" aria-hidden="true"></i> Preprints</h2>
+    {% include publication-list.html items=pubs.preprints %}
+  </section>
+
+  <section data-pub-group>
+    <h2 id="book-chapters"><i class="fas fa-book section-icon" aria-hidden="true"></i> Book Chapters</h2>
+    {% include publication-list.html items=pubs.books %}
+  </section>
+
+  <section data-pub-group>
+    <h2 id="journal-lead"><i class="fas fa-file-alt section-icon" aria-hidden="true"></i> Journals (Lead)</h2>
+    <section data-pub-group>
+      <h3 id="first-author-papers">First-author papers</h3>
+      {% include publication-list.html items=pubs.journals_first %}
+    </section>
+    <section data-pub-group>
+      <h3 id="corresponding-author-papers">Corresponding-author papers</h3>
+      {% include publication-list.html items=pubs.journals_corresponding %}
+    </section>
+  </section>
+
+  <section data-pub-group>
+    <h2 id="journal-coauthor"><i class="fas fa-users section-icon" aria-hidden="true"></i> Journals (Co-author)</h2>
+    {% include publication-list.html items=pubs.journals_coauthor %}
+  </section>
+
+  <section data-pub-group>
+    <h2 id="conferences"><i class="fas fa-microphone section-icon" aria-hidden="true"></i> Conferences</h2>
+    <p class="publication-note">The Presenter badge marks papers that I presented at the conference.</p>
+    <section data-pub-group>
+      <h3 id="first-author-papers-1">First-author papers</h3>
+      {% include publication-list.html items=pubs.conferences_first %}
+    </section>
+    <section data-pub-group>
+      <h3 id="co-author-papers">Co-author papers</h3>
+      {% include publication-list.html items=pubs.conferences_coauthor %}
+    </section>
+  </section>
+</div>

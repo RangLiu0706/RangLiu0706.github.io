@@ -6,6 +6,8 @@ const initializePageNavigation = () => {
   const siteNav = document.getElementById('site-nav');
   const menuButton = document.querySelector('#site-nav button');
   const mobileMenu = document.querySelector('#site-nav .hidden-links');
+  const visibleMenu = document.querySelector('#site-nav .visible-links');
+  const menuBreaks = [];
   const pageStatus = document.getElementById('page-status');
   const backToTop = document.getElementById('back-to-top');
   const root = document.documentElement;
@@ -46,6 +48,52 @@ const initializePageNavigation = () => {
     if (menuButton) menuButton.classList.remove('close');
     syncMenuExpanded();
     if (restoreFocus) focusWithoutScrolling(menuButton);
+  }
+
+  function contentWidth(element) {
+    const style = getComputedStyle(element);
+    return element.getBoundingClientRect().width - parseFloat(style.paddingLeft) -
+      parseFloat(style.paddingRight) - parseFloat(style.borderLeftWidth) -
+      parseFloat(style.borderRightWidth);
+  }
+
+  // Moves navigation links that do not fit into the menu behind the button.
+  function updateMenuOverflow() {
+    if (!siteNav || !menuButton || !mobileMenu || !visibleMenu) return;
+    // Links animate their spacing when they move; measure the final widths instead.
+    siteNav.classList.add('is-measuring');
+    const fullWidth = contentWidth(siteNav);
+    const widthBesideButton = () => fullWidth - contentWidth(menuButton) - 30;
+    let available = menuButton.classList.contains('hidden') ? fullWidth : widthBesideButton();
+
+    while (visibleMenu.children.length && contentWidth(visibleMenu) > available) {
+      menuBreaks.push(contentWidth(visibleMenu));
+      mobileMenu.prepend(visibleMenu.lastElementChild);
+      menuButton.classList.remove('hidden');
+      available = widthBesideButton();
+    }
+
+    // Restore every link that fits, including the space freed by the button itself.
+    while (menuBreaks.length && mobileMenu.children.length) {
+      const restored = menuBreaks.length === 1 ? fullWidth : widthBesideButton();
+      if (restored < menuBreaks[menuBreaks.length - 1]) break;
+      visibleMenu.append(mobileMenu.firstElementChild);
+      menuBreaks.pop();
+      // Font sizes may change at a breakpoint, so check that the link still fits.
+      if (contentWidth(visibleMenu) > restored) {
+        menuBreaks.push(contentWidth(visibleMenu));
+        mobileMenu.prepend(visibleMenu.lastElementChild);
+        break;
+      }
+    }
+
+    if (!menuBreaks.length) {
+      menuButton.classList.add('hidden');
+      closeMobileMenu();
+    }
+
+    contentWidth(visibleMenu);
+    siteNav.classList.remove('is-measuring');
   }
 
   function targetFromHash(hash) {
@@ -122,11 +170,13 @@ const initializePageNavigation = () => {
       if (performance.now() < anchorLock.until && !nearTarget && !reachedEnd) return;
       anchorLock = null;
     }
-    let current = subnavTargets[0].link;
-    subnavTargets.forEach(({ link, target }) => {
+    const visibleTargets = subnavTargets.filter(({ target }) => !target.closest('[hidden]'));
+    if (!visibleTargets.length) return;
+    let current = visibleTargets[0].link;
+    visibleTargets.forEach(({ link, target }) => {
       if (target.getBoundingClientRect().top <= offset) current = link;
     });
-    if (atBottom) current = subnavTargets[subnavTargets.length - 1].link;
+    if (atBottom) current = visibleTargets[visibleTargets.length - 1].link;
     setActiveSubnavLink(current);
   }
 
@@ -188,7 +238,7 @@ const initializePageNavigation = () => {
       if (active) link.setAttribute('aria-current', 'page');
       else link.removeAttribute('aria-current');
     });
-    if (typeof window.updateNav === 'function') window.updateNav();
+    updateMenuOverflow();
     queueStickyMeasurements();
   }
 
@@ -277,15 +327,79 @@ const initializePageNavigation = () => {
     }
   }
 
-  function bindCodeBadges() {
-    if (!container) return;
-    container.querySelectorAll('.pub-code-stars img').forEach(image => {
-      const stars = image.parentElement;
-      const updateStars = () => { stars.hidden = image.naturalWidth === 0; };
-      image.addEventListener('load', updateStars, { once: true });
-      image.addEventListener('error', updateStars, { once: true });
-      if (image.complete) updateStars();
+  // Search, year, topic, and feature filters on the Publications page.
+  function bindPublicationFilter() {
+    const form = container && container.querySelector('#pub-filter');
+    if (!form) return;
+    const search = form.querySelector('#pub-search');
+    const year = form.querySelector('#pub-year');
+    const count = form.querySelector('#pub-count');
+    const reset = form.querySelector('#pub-reset');
+    const toggles = Array.from(form.querySelectorAll('[aria-pressed]'));
+    const groups = Array.from(container.querySelectorAll('[data-pub-group]'));
+    const normalize = text => text.normalize('NFKD').replace(/[\u0300-\u036f]/g, '')
+      .replace(/[\u2010-\u2015]/g, '-').toLowerCase();
+    const items = Array.from(container.querySelectorAll('.pub-list > li')).map(element => ({
+      element,
+      text: normalize(element.querySelector('.pub-citation').textContent.replace(/\s+/g, ' ')),
+      topics: element.dataset.topics.split('|')
+    }));
+
+    function apply() {
+      const words = normalize(search.value).split(/\s+/).filter(Boolean);
+      const pressed = toggles.filter(button => button.getAttribute('aria-pressed') === 'true');
+      let visible = 0;
+      items.forEach(({ element, text, topics }) => {
+        const match = words.every(word => text.includes(word)) &&
+          (!year.value || element.dataset.year === year.value) &&
+          pressed.every(button => (button.dataset.topic
+            ? topics.includes(button.dataset.topic)
+            : element.hasAttribute(`data-${button.dataset.flag}`)));
+        element.hidden = !match;
+        if (match) visible += 1;
+      });
+      groups.forEach(group => { group.hidden = !group.querySelector('.pub-list > li:not([hidden])'); });
+      subnavLinks.forEach(link => {
+        const target = targetFromHash(link.hash);
+        link.parentElement.hidden = Boolean(target && target.closest('[hidden]'));
+      });
+      const filtered = visible !== items.length;
+      count.textContent = filtered
+        ? (visible ? `Showing ${visible} of ${items.length} publications` : 'No matching publications')
+        : `${items.length} publications`;
+      reset.hidden = !(words.length || year.value || pressed.length);
+      queueStickyMeasurements();
+    }
+
+    form.addEventListener('submit', event => event.preventDefault());
+    search.addEventListener('input', apply);
+    year.addEventListener('change', apply);
+    toggles.forEach(button => button.addEventListener('click', () => {
+      button.setAttribute('aria-pressed', String(button.getAttribute('aria-pressed') !== 'true'));
+      apply();
+    }));
+    reset.addEventListener('click', () => {
+      search.value = '';
+      year.value = '';
+      toggles.forEach(button => button.setAttribute('aria-pressed', 'false'));
+      apply();
+      search.focus({ preventScroll: true });
     });
+    form.hidden = false;
+    apply();
+  }
+
+  async function copyBibtex(button) {
+    const source = button.parentElement.querySelector('pre');
+    try {
+      await navigator.clipboard.writeText(source.textContent);
+      button.textContent = 'Copied!';
+    } catch (error) {
+      // Leave the entry selected so it can be copied from the keyboard.
+      window.getSelection().selectAllChildren(source);
+      button.textContent = 'Selected';
+    }
+    setTimeout(() => { button.textContent = 'Copy'; }, 2000);
   }
 
   function bindSubnav() {
@@ -362,7 +476,7 @@ const initializePageNavigation = () => {
         updateTopnavHighlight();
         bindSubnav();
         updateEventLinks();
-        bindCodeBadges();
+        bindPublicationFilter();
         rerunScripts();
         bindSiteStats(true);
         container.setAttribute('aria-busy', 'false');
@@ -398,6 +512,8 @@ const initializePageNavigation = () => {
 
   document.addEventListener('click', event => {
     if (siteNav && !siteNav.contains(event.target)) closeMobileMenu();
+    const copyButton = event.target.closest('.pub-bibtex-copy');
+    if (copyButton) copyBibtex(copyButton);
   });
   document.addEventListener('keydown', event => {
     if (event.key === 'Escape' && mobileMenu && !mobileMenu.classList.contains('hidden')) {
@@ -424,7 +540,10 @@ const initializePageNavigation = () => {
     updateSubnavHighlight();
     scheduleHashScroll(window.location.hash);
   });
-  window.addEventListener('resize', queueStickyMeasurements);
+  window.addEventListener('resize', () => {
+    updateMenuOverflow();
+    queueStickyMeasurements();
+  });
   window.addEventListener('scroll', queueScrollState, { passive: true });
 
   // A manual gesture cancels anchor locking, so the scroll spy follows the reader.
@@ -447,6 +566,10 @@ const initializePageNavigation = () => {
   }, { once: true });
 
   if (mobileMenu && menuButton) {
+    menuButton.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+      menuButton.classList.toggle('close');
+    });
     new MutationObserver(syncMenuExpanded).observe(mobileMenu,
       { attributes: true, attributeFilter: ['class'] });
     syncMenuExpanded();
@@ -454,7 +577,7 @@ const initializePageNavigation = () => {
   updateTopnavHighlight();
   bindSubnav();
   updateEventLinks();
-  bindCodeBadges();
+  bindPublicationFilter();
   bindSiteStats();
   updateScrollState();
   if (window.location.hash) scheduleHashScroll(window.location.hash);

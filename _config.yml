@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Rang Liu"
-description              : "Humboldt Postdoctoral Research Fellow"
+description              : "Rang Liu is a Humboldt Postdoctoral Research Fellow at FAU Erlangen-Nürnberg working on integrated sensing and communication (ISAC), reconfigurable intelligent surfaces, reconfigurable antennas, and MIMO signal processing."
 repository               : "RangLiu0706/RangLiu0706.github.io"
 url                      : "https://rangliu0706.github.io"
 baseurl                  : ""
@@ -25,9 +25,11 @@ google_analytics_id      :
 author:
   name             : "Rang Liu"
   avatar           : "images/Rang.jpg"
+  position         : "Humboldt Postdoctoral Research Fellow"
   bio              : "Institute for Digital Communications, FAU"
   location         : "Erlangen, Germany"
-  employer         : "FAU"
+  # To show a CV link in the sidebar, add the PDF and uncomment this line:
+  # cv               : "files/Rang_Liu_CV.pdf"
   github           : "RangLiu0706"
   googlescholar    : "https://scholar.google.com/citations?user=YVZWuQcAAAAJ&hl=en"
   linkedin         : "rangliu0706"
@@ -49,21 +51,14 @@ exclude:
   - .jekyll-assets-cache
   - .sass-cache
   - .github
-  - CHANGELOG
-  - Capfile
   - Gemfile
-  - Gruntfile.js
   - LICENSE
-  - README
-  - Rakefile
-  - assets/js/_main.js
-  - assets/js/plugins
-  - assets/js/vendor
+  - README.md
   - config
-  - gulpfile.js
+  - google_scholar_crawler
   - log
-  - node_modules
-  - package.json
+  - run_server.sh
+  - scripts
   - tmp
   - vendor
 keep_files:
@@ -119,14 +114,12 @@ plugins:
   - jekyll-paginate
   - jekyll-sitemap
   - jekyll-gist
-  - jekyll-feed
   - jekyll-redirect-from
 # mimic GitHub Pages with --safe
 whitelist:
   - jekyll-paginate
   - jekyll-sitemap
   - jekyll-gist
-  - jekyll-feed
   - jekyll-redirect-from
 
 
