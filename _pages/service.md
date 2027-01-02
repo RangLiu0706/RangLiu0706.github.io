@@ -11,17 +11,15 @@ description: "Editorial service, conference organization, tutorials, and invited
 <nav class="subnav subnav--service" aria-label="Service and talks sections">
   <ul>
     <li><a href="#editorial-service" target="_self"><i class="fas fa-edit nav-icon" aria-hidden="true"></i> Editorial</a></li>
-    <li><a href="#conference-organization" target="_self"><i class="fas fa-users nav-icon" aria-hidden="true"></i> Organization</a></li>
-    <li><a href="#technical-program-committees" target="_self"><i class="fas fa-list-alt nav-icon" aria-hidden="true"></i> TPC</a></li>
     <li><a href="#tutorials" target="_self"><i class="fas fa-chalkboard-teacher nav-icon" aria-hidden="true"></i> Tutorials</a></li>
     <li><a href="#invited-talks" target="_self"><i class="fas fa-microphone nav-icon" aria-hidden="true"></i> Talks</a></li>
+    <li><a href="#conference-organization" target="_self"><i class="fas fa-users nav-icon" aria-hidden="true"></i> Organization</a></li>
+    <li><a href="#technical-program-committees" target="_self"><i class="fas fa-list-alt nav-icon" aria-hidden="true"></i> TPC</a></li>
     <li><a href="#journal-reviewing" target="_self"><i class="fas fa-clipboard-check nav-icon" aria-hidden="true"></i> Reviewing</a></li>
   </ul>
 </nav>
 
-<h2 id="professional-service"><i class="fas fa-globe section-icon" aria-hidden="true"></i> Professional Service</h2>
-
-### Editorial Service
+<h2 id="editorial-service"><i class="fas fa-edit section-icon" aria-hidden="true"></i> Editorial Service</h2>
 
 - Oct. 2026–Present
 
@@ -35,6 +33,38 @@ description: "Editorial service, conference organization, tutorials, and invited
 
   **Associate Editor**, [*IEEE Wireless Communications Letters (WCL)*](https://www.comsoc.org/publications/journals/ieee-wcl/ieee-wireless-communications-letters-editorial-board).
 {: .dated-records role="list"}
+
+<h2 id="talks-and-tutorials"><i class="fas fa-chalkboard-teacher section-icon" aria-hidden="true"></i> Tutorials &amp; Talks</h2>
+
+### Tutorials
+
+- Dec. 7, 2026
+
+  [Clutter-Aware Integrated Sensing and Communication: Models, Suppression, and Proactive Management](https://globecom2026.ieee-globecom.org/events/tut-14-clutter-aware-integrated-sensing-and-communication-models-suppression-and-proactive)<br>
+  Tutorial TUT-14, IEEE Global Communications Conference (GLOBECOM), with A. Lee Swindlehurst and Ming Li.<br>
+  Slides: [Part 2, Rang Liu](/files/GLOBECOM2026_TUT14_Part2.pdf) · [Part 3, Ming Li](/files/GLOBECOM2026_TUT14_Part3.pdf)
+
+- Aug. 7, 2026
+
+  [Advanced Communications and Signal Processing for Reconfigurable Wireless Systems](https://iccc2026.ieee-iccc.org/tutorials)<br>
+  Tutorial TUT-09, IEEE/CIC International Conference on Communications in China (ICCC), with Shanpu Shen, Hongyu Li, and Pinjun Zheng.
+{: .dated-records role="list"}
+
+### Invited Talks
+
+- Jul. 16, 2026
+
+  [MIMO-OFDM ISAC: From Parameter Estimation to Waveform and Resource Allocation Design](https://signalprocessingsociety.org/events/sps-webinar-mimo-ofdm-isac-parameter-estimation-waveform-and-resource-allocation-design)<br>
+  IEEE Signal Processing Society Webinar, with Zichao Xiao. [Video](https://rc.signalprocessingsociety.org/education/publication-webinars/sps_edu_web_xiao_071626) · [Slides](https://rc.signalprocessingsociety.org/education/publication-webinars/sps_edu_web_xiao_071626_sld)<br>
+  Related paper: “[A novel joint angle-range-velocity estimation method for MIMO-OFDM ISAC systems](https://ieeexplore.ieee.org/document/10634583),” *IEEE Trans. Signal Process.*, 2024.
+
+- Mar. 13, 2024
+
+  [Joint Waveform and Beamforming Design for RIS-Aided ISAC Systems](https://rc.signalprocessingsociety.org/education/webinars/spsweb24007)<br>
+  IEEE Signal Processing Society Webinar. [Video](https://rc.signalprocessingsociety.org/education/webinars/spsweb24007) · [Slides](/RIS-ISAC.pdf)
+{: .dated-records role="list"}
+
+<h2 id="conference-service"><i class="fas fa-users section-icon" aria-hidden="true"></i> Conference Service</h2>
 
 ### Conference Organization
 
@@ -68,35 +98,6 @@ description: "Editorial service, conference organization, tutorials, and invited
 - <span>IEEE Conference on Integrated Sensing and Communications (ISAC)</span> <span>2026</span>
 - <span>IEEE International Symposium on Joint Communications &amp; Sensing (JC&amp;S)</span> <span>2024, 2025, 2026, 2027</span>
 {: .committee-records role="list"}
-
-<h2 id="talks-and-tutorials"><i class="fas fa-chalkboard-teacher section-icon" aria-hidden="true"></i> Tutorials &amp; Talks</h2>
-
-### Tutorials
-
-- Dec. 7, 2026
-
-  [Clutter-Aware Integrated Sensing and Communication: Models, Suppression, and Proactive Management](https://globecom2026.ieee-globecom.org/events/tut-14-clutter-aware-integrated-sensing-and-communication-models-suppression-and-proactive)<br>
-  Tutorial TUT-14, IEEE Global Communications Conference (GLOBECOM), with A. Lee Swindlehurst and Ming Li.
-
-- Aug. 7, 2026
-
-  [Advanced Communications and Signal Processing for Reconfigurable Wireless Systems](https://iccc2026.ieee-iccc.org/tutorials)<br>
-  Tutorial TUT-09, IEEE/CIC International Conference on Communications in China (ICCC), with Shanpu Shen, Hongyu Li, and Pinjun Zheng.
-{: .dated-records role="list"}
-
-### Invited Talks
-
-- Jul. 16, 2026
-
-  [MIMO-OFDM ISAC: From Parameter Estimation to Waveform and Resource Allocation Design](https://signalprocessingsociety.org/events/sps-webinar-mimo-ofdm-isac-parameter-estimation-waveform-and-resource-allocation-design)<br>
-  IEEE Signal Processing Society Webinar, with Zichao Xiao. [Video](https://rc.signalprocessingsociety.org/education/publication-webinars/sps_edu_web_xiao_071626) · [Slides](https://rc.signalprocessingsociety.org/education/publication-webinars/sps_edu_web_xiao_071626_sld)<br>
-  Related paper: “[A novel joint angle-range-velocity estimation method for MIMO-OFDM ISAC systems](https://ieeexplore.ieee.org/document/10634583),” *IEEE Trans. Signal Process.*, 2024.
-
-- Mar. 13, 2024
-
-  [Joint Waveform and Beamforming Design for RIS-Aided ISAC Systems](https://rc.signalprocessingsociety.org/education/webinars/spsweb24007)<br>
-  IEEE Signal Processing Society Webinar. [Video](https://rc.signalprocessingsociety.org/education/webinars/spsweb24007) · [Slides](/RIS-ISAC.pdf)
-{: .dated-records role="list"}
 
 <h2 id="journal-reviewing" data-expand-details="journal-reviewing-list"><i class="fas fa-clipboard-check section-icon" aria-hidden="true"></i> Journal Reviewing</h2>
 

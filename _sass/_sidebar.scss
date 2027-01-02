@@ -194,3 +194,17 @@
     }
   }
 }
+
+// On phones, inner pages show only the main contact links; Home keeps them all.
+body:not(.is-home) {
+  @media (max-width: 924.98px) {
+    .author__extra,
+    #copy-email-btn { display: none; }
+
+    .author__urls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.15rem 1rem;
+    }
+  }
+}

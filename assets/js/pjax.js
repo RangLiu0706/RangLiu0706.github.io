@@ -335,6 +335,7 @@ const initializePageNavigation = () => {
     const year = form.querySelector('#pub-year');
     const count = form.querySelector('#pub-count');
     const reset = form.querySelector('#pub-reset');
+    const filterToggle = form.querySelector('#pub-filter-toggle');
     const toggles = Array.from(form.querySelectorAll('[aria-pressed]'));
     const groups = Array.from(container.querySelectorAll('[data-pub-group]'));
     const normalize = text => text.normalize('NFKD').replace(/[\u0300-\u036f]/g, '')
@@ -363,11 +364,11 @@ const initializePageNavigation = () => {
         const target = targetFromHash(link.hash);
         link.parentElement.hidden = Boolean(target && target.closest('[hidden]'));
       });
-      const filtered = visible !== items.length;
-      count.textContent = filtered
-        ? (visible ? `Showing ${visible} of ${items.length} publications` : 'No matching publications')
-        : `${items.length} publications`;
-      reset.hidden = !(words.length || year.value || pressed.length);
+      const filtering = Boolean(words.length || year.value || pressed.length);
+      count.textContent = !filtering ? ''
+        : (visible ? `${visible} result${visible === 1 ? '' : 's'}` : 'No matching publications');
+      filterToggle.textContent = pressed.length ? `Filters (${pressed.length})` : 'Filters';
+      reset.hidden = !filtering;
       queueStickyMeasurements();
     }
 
@@ -378,6 +379,10 @@ const initializePageNavigation = () => {
       button.setAttribute('aria-pressed', String(button.getAttribute('aria-pressed') !== 'true'));
       apply();
     }));
+    filterToggle.addEventListener('click', () => {
+      filterToggle.setAttribute('aria-expanded', String(form.classList.toggle('is-open')));
+      queueStickyMeasurements();
+    });
     reset.addEventListener('click', () => {
       search.value = '';
       year.value = '';
@@ -470,6 +475,7 @@ const initializePageNavigation = () => {
         if (!next || !container) throw new Error('Page content was not found');
         statsCleanup();
         container.innerHTML = next.innerHTML;
+        document.body.classList.toggle('is-home', doc.body.classList.contains('is-home'));
         const docTitle = doc.querySelector('title');
         if (docTitle) document.title = docTitle.textContent;
         if (addToHistory) history.pushState(null, '', url);

@@ -10,7 +10,7 @@
   z-index: 20;
 
   &__inner-wrap {
-    max-width: 1160px;
+    max-width: $page-width;
     margin: 0 auto;
     @include clearfix;
     padding: .5em;

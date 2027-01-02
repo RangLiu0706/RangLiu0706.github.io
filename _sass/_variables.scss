@@ -106,6 +106,9 @@ $masthead-link-color-hover  : mix(#000, $primary-color, 25%);
    ========================================================================== */
 
 @include breakpoint-set("to ems", true);
+
+// Widest page area: sidebar, gap, and content together.
+$page-width                 : 1240px;
 /*
 $small                      : 400px;
 $medium                     : 500px;

@@ -24,7 +24,7 @@
       {%- if p.publisher_link %}<a class="pub-badge pub-link" href="{{ p.publisher_link }}">{{ p.publisher_label }}</a>{% endif -%}
       {%- if p.program %}<a class="pub-badge pub-link" href="{{ p.program }}">Program</a>{% endif -%}
       {%- if p.code %}{% include publication-code.html repo=p.code stars=p.code_stars %}{% endif -%}
-      {%- if p.highly_cited %}<span class="pub-badge pub-highly-cited"><i class="fas fa-trophy" aria-hidden="true"></i> Highly Cited</span>{% endif -%}
+      {%- if p.highly_cited %}<span class="pub-badge pub-highly-cited" title="Highly Cited Paper, Clarivate Essential Science Indicators"><i class="fas fa-trophy" aria-hidden="true"></i> ESI Highly Cited</span>{% endif -%}
       {%- if p.presenter %}<span class="pub-badge pub-presenter" title="Presented by Rang Liu"><i class="fas fa-microphone" aria-hidden="true"></i> Presenter</span>{% endif -%}
       <details class="pub-bibtex"><summary class="pub-badge pub-link" aria-label="BibTeX for {{ p.title | escape }}">BibTeX</summary>{% include publication-bibtex.html p=p %}</details>
     </span>

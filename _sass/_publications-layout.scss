@@ -13,11 +13,10 @@
     color: $dark-gray;
   }
 
-  > .publication-note + section h2 { margin-top: 1.25rem; }
+  > section:first-child > h2 { margin-top: 1.25rem; }
   h3 { margin: 1.25rem 0 0.35rem; }
 
   .pub-list {
-    max-width: 86ch;
     padding-inline-start: 1.9em;
     margin: 0;
 
@@ -137,6 +136,8 @@
   input { flex: 1 1 auto; min-width: 0; }
   select { flex: 0 0 auto; width: auto; }
 
+  .pub-filter-toggle { display: none; }
+
   .pub-filter-topics {
     display: flex;
     flex-wrap: wrap;
@@ -161,7 +162,6 @@
     display: flex;
     align-items: center;
     gap: 0.75rem;
-    min-height: 1.9rem;
     margin: 0.5rem 0 0;
     color: $dark-gray;
     font-size: 0.875rem;
@@ -169,6 +169,27 @@
 
   @media (pointer: coarse) {
     button { min-height: 36px; }
+  }
+
+  /* On phones, the topic buttons open from the Filters button. */
+  @media (max-width: 47.99em) {
+    .pub-filter-row { flex-wrap: wrap; }
+    input { flex-basis: 100%; }
+    select { flex: 1 1 0; }
+
+    .pub-filter-toggle {
+      display: block;
+      flex: 1 1 0;
+      height: 44px;
+      border-radius: 6px;
+      font-size: 1rem;
+
+      &::after { content: "\25BE"; display: inline-block; margin-left: 0.35em; }
+      &[aria-expanded="true"]::after { transform: rotate(180deg); }
+    }
+
+    .pub-filter-topics { display: none; }
+    &.is-open .pub-filter-topics { display: flex; }
   }
 
   @media print { display: none; }

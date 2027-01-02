@@ -372,26 +372,6 @@
 
 
 /* ══════════════════════════════════════════
-   Homepage: Research Tags
-   ══════════════════════════════════════════ */
-.research-tags {
-  margin: 0.75em 0 1.5em;
-}
-
-.research-tag {
-  display: inline-block;
-  background: #e8f0fe;
-  color: $link-color;
-  font-size: 0.8125rem;
-  font-weight: 500;
-  padding: 0.25em 0.7em;
-  margin: 0.2em 0.3em 0.2em 0;
-  border-radius: 999px;
-  white-space: nowrap;
-}
-
-
-/* ══════════════════════════════════════════
    Homepage: News Timeline
    ══════════════════════════════════════════ */
 .news-timeline {
@@ -547,9 +527,10 @@
   gap: 0.75rem;
 
   article {
-    display: flex;
-    align-items: center;
-    gap: 1.25rem;
+    display: grid;
+    grid-template-columns: 250px minmax(0, 1fr);
+    grid-template-rows: 1fr auto auto 1fr;
+    column-gap: 1.25rem;
     border: 1px solid $border-color;
     border-radius: 8px;
     padding: 1rem 1.125rem;
@@ -557,7 +538,8 @@
   }
 }
 
-.research-body { flex: 1 1 auto; min-width: 0; }
+.research-highlights h3 { grid-area: 2 / 2; }
+.research-body { grid-area: 3 / 2; min-width: 0; }
 .page__content .research-more { margin-top: 0.75rem; }
 
 /* Paper figures next to each research topic */
@@ -565,7 +547,8 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  flex: 0 0 230px;
+  grid-area: 1 / 1 / -1;
+  align-self: center;
   height: 180px;
 
   img {
@@ -582,21 +565,16 @@
   }
 }
 
-.page__content .research-credit {
-  margin: 0.6rem 0 0;
-  color: $dark-gray;
-  font-size: 0.8125rem;
-}
-
 @media (max-width: 47.99em) {
+  /* Title, figure, and text follow the document order. */
   .research-highlights article {
+    display: flex;
     flex-direction: column;
-    align-items: stretch;
     gap: 0.75rem;
   }
 
   .research-figure {
-    flex: none;
+    align-self: auto;
     height: auto;
     img { max-height: 220px; }
   }
@@ -630,6 +608,12 @@
   gap: 0.4rem 1rem;
   font-size: 0.875rem;
   .pub-code { margin: 0; }
+
+  &--rows {
+    flex-direction: column;
+    align-items: flex-start;
+    > span { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 1rem; }
+  }
 }
 
 .site-stats {

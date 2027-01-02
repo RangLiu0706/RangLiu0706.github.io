@@ -31,20 +31,19 @@ description: "Journal articles, conference papers, book chapters, and preprints 
       <option value="{{ year }}">{{ year }}</option>
       {%- endfor %}
     </select>
+    <button type="button" id="pub-filter-toggle" class="pub-filter-toggle" aria-expanded="false" aria-controls="pub-filter-topics">Filters</button>
   </div>
-  <div class="pub-filter-topics" role="group" aria-label="Filter by topic or feature">
+  <div id="pub-filter-topics" class="pub-filter-topics" role="group" aria-label="Filter by topic or feature">
     {%- for topic in topics %}
     <button type="button" data-topic="{{ topic }}" aria-pressed="false">{{ topic }}</button>
     {%- endfor %}
     <button type="button" data-flag="code" aria-pressed="false">With code</button>
-    <button type="button" data-flag="cited" aria-pressed="false">Highly cited</button>
+    <button type="button" data-flag="cited" aria-pressed="false">ESI Highly Cited</button>
   </div>
-  <p class="pub-filter-status"><span id="pub-count" role="status">{{ all_pubs | size }} publications</span> <button type="button" id="pub-reset" hidden>Clear filters</button></p>
+  <p class="pub-filter-status"><span id="pub-count" role="status"></span> <button type="button" id="pub-reset" hidden>Clear filters</button></p>
 </form>
 
 <div class="bibliography">
-  <p class="publication-note">* Corresponding author.</p>
-
   <section data-pub-group>
     <h2 id="preprints"><i class="fas fa-edit section-icon" aria-hidden="true"></i> Preprints</h2>
     {% include publication-list.html items=pubs.preprints %}

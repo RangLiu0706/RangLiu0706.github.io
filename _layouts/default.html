@@ -9,7 +9,7 @@ layout: compress
     {% include head/custom.html %}
   </head>
 
-  <body>
+  <body{% if page.url == '/' %} class="is-home"{% endif %}>
 
     {% include masthead.html %}
 

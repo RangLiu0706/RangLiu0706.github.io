@@ -10,27 +10,13 @@ description: "Rang Liu is a Humboldt Postdoctoral Research Fellow at FAU Erlange
 
 ## <i class="fas fa-user section-icon" aria-hidden="true"></i> About Me {#about-me}
 
-{% assign pubs = site.data.publications %}
-{% assign lead_journals = pubs.journals_first | concat: pubs.journals_corresponding %}
-{% assign journals = lead_journals | concat: pubs.journals_coauthor %}
-{% assign cited = journals | where: "highly_cited", true %}
+My research focuses on signal processing and optimization for integrated sensing and communication (ISAC). I design waveforms and beamformers for massive MIMO systems and investigate how reconfigurable intelligent surfaces (RISs) and reconfigurable antennas can enhance sensing and communication performance. My recent work addresses target parameter estimation and clutter suppression in MIMO-OFDM systems.
 
-I work on signal processing and optimization for wireless networks that sense their surroundings while they communicate. My main topic is integrated sensing and communication (ISAC), with a particular focus on what massive MIMO, reconfigurable intelligent surfaces (RIS), and reconfigurable antennas can bring to it.
+A long-term goal of my research is to enable wireless networks to learn about their physical surroundings from continuous radio observations and use this knowledge to improve both sensing and communication.
 
-I have co-authored [{{ journals | size }} journal papers]({{ '/publications/' | relative_url }}){:target="_self"}, including {{ lead_journals | size }} as first or corresponding author and {{ cited | size }} that are highly cited. I also release code for my papers on [GitHub](https://github.com/RangLiu0706?tab=repositories).
+I am a Humboldt Postdoctoral Research Fellow at FAU Erlangen-Nürnberg, where I work with [Prof. Robert Schober](https://www.idc.tf.fau.eu/faudir/prof-dr-ing-robert-schober/). Previously, I was a Postdoctoral Scholar at the University of California, Irvine, working with [Prof. A. Lee Swindlehurst](https://engineering.uci.edu/directory/swindlehurst_lee.php). I received my Ph.D. from Dalian University of Technology in 2023 under the supervision of [Prof. Ming Li](https://faculty.dlut.edu.cn/2014011075/en/index.htm).
 
-I am currently a Humboldt Postdoctoral Research Fellow at the Institute for Digital Communications, Friedrich-Alexander University Erlangen-Nürnberg (FAU), working with [Prof. Robert Schober](https://www.idc.tf.fau.eu/faudir/prof-dr-ing-robert-schober/). Before that, I spent two and a half years as a Postdoctoral Scholar at the University of California, Irvine, with [Prof. A. Lee Swindlehurst](https://engineering.uci.edu/directory/swindlehurst_lee.php). I received my Ph.D. in 2023, advised by [Prof. Ming Li](https://faculty.dlut.edu.cn/2014011075/en/index.htm), and my B.Eng. in 2018, both from Dalian University of Technology, China.
-
-<div class="research-tags">
-  <span class="research-tag">ISAC</span>
-  <span class="research-tag">RIS</span>
-  <span class="research-tag">Reconfigurable Antennas</span>
-  <span class="research-tag">Massive MIMO</span>
-  <span class="research-tag">MIMO-OFDM</span>
-  <span class="research-tag">Beamforming</span>
-  <span class="research-tag">Signal Processing</span>
-  <span class="research-tag">Optimization</span>
-</div>
+Code and reproducible examples for selected publications are available on [GitHub](https://github.com/RangLiu0706?tab=repositories).
 
 {% assign tutorial_url = "https://globecom2026.ieee-globecom.org/events/tut-14-clutter-aware-integrated-sensing-and-communication-models-suppression-and-proactive" %}
 {% assign tutorial_end = "2026-12-07T17:00:00+08:00" %}
@@ -41,61 +27,55 @@ I am currently a Humboldt Postdoctoral Research Fellow at the Institute for Digi
 
 <div class="research-highlights" id="selected-code-repositories">
   <article>
+    <h3>Joint Target Parameter Estimation in MIMO-OFDM Systems</h3>
+    {% include research-figure.html name="ofdm-estimation" height="527" alt="Data cube over angle, range, and Doppler bins with a single peak at the target" %}
+    <div class="research-body">
+    <p>We jointly estimate the angle, range, and radial velocity of multiple targets by processing the echoes of a MIMO-OFDM communication signal across antennas, subcarriers, and OFDM symbols. Differences in range or Doppler help resolve targets with similar angles of arrival.</p>
+    <div class="research-links research-links--rows">
+      <span><a href="https://ieeexplore.ieee.org/document/10634583">IEEE Trans. Signal Processing, 2024</a> {% include publication-code.html repo="RangLiu0706/Parameter-Estimation-MIMO-OFDM-ISAC" %}</span>
+      <span><a href="https://signalprocessingsociety.org/events/sps-webinar-mimo-ofdm-isac-parameter-estimation-waveform-and-resource-allocation-design">IEEE SPS webinar</a> <a href="https://rc.signalprocessingsociety.org/education/publication-webinars/sps_edu_web_xiao_071626">Video</a> <a href="https://rc.signalprocessingsociety.org/education/publication-webinars/sps_edu_web_xiao_071626_sld">Slides</a></span>
+      <span><a href="https://arxiv.org/abs/2603.13580">Preprint on extended targets, 2026</a></span>
+    </div>
+    </div>
+  </article>
+  <article>
+    <h3>Clutter-Aware ISAC</h3>
     {% include research-figure.html name="clutter-scenarios" height="610" alt="Four ISAC environments with clutter: an urban street, an office, a rural area, and a factory" %}
     <div class="research-body">
-    <h3>Clutter-aware ISAC</h3>
     {% if build_epoch < end_epoch %}
     <a class="tutorial-notice" data-upcoming-until="{{ tutorial_end }}" href="{{ tutorial_url }}"><i class="fas fa-calendar-alt" aria-hidden="true"></i> <span><strong>Upcoming tutorial</strong> · IEEE GLOBECOM · <time datetime="2026-12-07T14:00:00+08:00">Dec.&nbsp;7</time> · Macau&nbsp;<span aria-hidden="true">→</span></span></a>
     {% endif %}
-    <p>Echoes from buildings, terrain, and other objects often bury the target that a network is trying to sense. This review covers how to model clutter in MIMO-OFDM ISAC systems, how to suppress it at the receiver, and how to design transmissions that avoid it. MATLAB examples are included.</p>
-    <div class="research-links">
-      <a href="https://ieeexplore.ieee.org/document/11456914/">Proceedings of the IEEE, 2026</a>
-      {% include publication-code.html repo="RangLiu0706/Clutter-Aware-ISAC-Tutorial" %}
-      <a href="{{ tutorial_url }}"{% if build_epoch < end_epoch %} data-show-after="{{ tutorial_end }}" hidden{% endif %}>GLOBECOM tutorial</a>
+    <p>In MIMO-OFDM sensing, clutter statistics can vary with the transmitted data even when the scene does not change. We review how to model this dependence, suppress clutter at the receiver across space, time, and frequency, and design transmit beams and waveforms that avoid it.</p>
+    <div class="research-links research-links--rows">
+      <span><a href="https://ieeexplore.ieee.org/document/11456914/">Proceedings of the IEEE, 2026</a> {% include publication-code.html repo="RangLiu0706/Clutter-Aware-ISAC-Tutorial" %}</span>
+      <span><a href="{{ tutorial_url }}"{% if build_epoch < end_epoch %} data-show-after="{{ tutorial_end }}" hidden{% endif %}>GLOBECOM tutorial</a> <a href="/files/GLOBECOM2026_TUT14_Part2.pdf">Slides, Part 2</a> <a href="/files/GLOBECOM2026_TUT14_Part3.pdf">Slides, Part 3</a></span>
     </div>
     </div>
   </article>
   <article>
-    {% include research-figure.html name="multi-domain-network" height="426" alt="Several base stations and reconfigurable surfaces in a city jointly serving users and sensing targets" %}
-    <div class="research-body">
-    <h3>Multi-domain ISAC optimization</h3>
-    <p>Most ISAC designs optimize the baseband processing of a single access point. This article adds electromagnetic shaping and network cooperation, and examines the trade-offs of optimizing all three domains together. The code reproduces the case study in Figure 5.</p>
-    <div class="research-links">
-      <a href="https://ieeexplore.ieee.org/document/11347588/">IEEE Wireless Communications, 2026</a>
-      {% include publication-code.html repo="RangLiu0706/Multi-Domain-Optimization-for-ISAC" %}
-    </div>
-    </div>
-  </article>
-  <article>
-    {% include research-figure.html name="ofdm-estimation" height="527" alt="Data cube over angle, range, and Doppler bins with a single peak at the target" %}
-    <div class="research-body">
-    <h3>Target estimation with MIMO-OFDM signals</h3>
-    <p>A base station can sense with the same OFDM signal it uses for communication. This paper estimates the angle, range, and velocity of each target jointly from all received echoes, which improves both processing gain and resolution. The webinar extends the topic to waveform design and resource allocation.</p>
-    <div class="research-links">
-      <a href="https://ieeexplore.ieee.org/document/10634583">IEEE Trans. Signal Processing, 2024</a>
-      {% include publication-code.html repo="RangLiu0706/Parameter-Estimation-MIMO-OFDM-ISAC" %}
-      <a href="https://signalprocessingsociety.org/events/sps-webinar-mimo-ofdm-isac-parameter-estimation-waveform-and-resource-allocation-design">IEEE SPS webinar</a>
-      <a href="https://rc.signalprocessingsociety.org/education/publication-webinars/sps_edu_web_xiao_071626">Video</a>
-      <a href="https://rc.signalprocessingsociety.org/education/publication-webinars/sps_edu_web_xiao_071626_sld">Slides</a>
-    </div>
-    </div>
-  </article>
-  <article>
+    <h3>RIS-Assisted Sensing and Communication</h3>
     {% include research-figure.html name="ris-deployments" height="480" alt="RIS deployments in a city: active, distributed, drone-mounted, and target-mounted surfaces" %}
     <div class="research-body">
-    <h3>RIS-assisted ISAC</h3>
-    <p>A reconfigurable intelligent surface shapes the propagation environment, which can benefit sensing and communication at the same time. Three highly cited papers cover the main applications and open problems, joint waveform and surface design, and beamforming for target detection and parameter estimation.</p>
-    <div class="research-links">
+    <p>We jointly design transmit waveforms, beamformers, and RIS reflection coefficients. One design maximizes the radar SINR under communication quality-of-service constraints. Another maximizes the downlink sum rate under constraints on target detection or parameter estimation.</p>
+    <div class="research-links research-links--rows">
       <span><a href="https://ieeexplore.ieee.org/document/10077119/">Overview, 2023</a> {% include publication-code.html repo="RangLiu0706/RIS_ISAC_magazine" %}</span>
       <span><a href="https://ieeexplore.ieee.org/document/9769997">Waveform design, 2022</a> {% include publication-code.html repo="RangLiu0706/waveform-design-for-RIS-ISAC" %}</span>
       <span><a href="https://ieeexplore.ieee.org/document/10364735">Beamforming design, 2024</a> {% include publication-code.html repo="RangLiu0706/SNR-CRB-constrained-beamforming-for-RIS-ISAC" %}</span>
     </div>
     </div>
   </article>
+  <article>
+    <h3>Multi-Domain Optimization for ISAC</h3>
+    {% include research-figure.html name="multi-domain-network" height="426" alt="Several base stations and reconfigurable surfaces in a city jointly serving users and sensing targets" %}
+    <div class="research-body">
+    <p>We study the interplay between electromagnetic shaping, baseband processing, and network cooperation in ISAC. Our case study jointly optimizes access point selection, subcarrier allocation, beamforming, and antenna polarization to maximize the radar SINR under a downlink sum-rate constraint.</p>
+    <div class="research-links">
+      <a href="https://ieeexplore.ieee.org/document/11347588/">IEEE Wireless Communications, 2026</a>
+      {% include publication-code.html repo="RangLiu0706/Multi-Domain-Optimization-for-ISAC" %}
+    </div>
+    </div>
+  </article>
 </div>
-
-Figures are taken from the corresponding papers; select one to enlarge it. © IEEE.
-{: .research-credit}
 
 [All publications]({{ '/publications/' | relative_url }}){:target="_self"} · [All GitHub repositories](https://github.com/RangLiu0706?tab=repositories)
 {: .research-more}
@@ -106,7 +86,7 @@ Figures are taken from the corresponding papers; select one to enlarge it. © IE
   <ul class="news-timeline">
     <li>
       <span class="news-date">Dec. 2026</span>
-      <span class="news-text">Gave a tutorial on clutter-aware ISAC at <a href="https://www.idc.tf.fau.eu/2026/12/10/strong-idc-participation-at-ieee-globecom-2026-in-macau/">IEEE GLOBECOM 2026</a> in Macau, together with A. Lee Swindlehurst and Ming Li.</span>
+      <span class="news-text">Co-presented a tutorial on clutter-aware ISAC with A. Lee Swindlehurst and Ming Li at <a href="https://www.idc.tf.fau.eu/2026/12/10/strong-idc-participation-at-ieee-globecom-2026-in-macau/">IEEE GLOBECOM 2026</a> in Macau.</span>
     </li>
     <li>
       <span class="news-date">Nov. 2026</span>
@@ -135,6 +115,14 @@ Figures are taken from the corresponding papers; select one to enlarge it. © IE
       <li>
         <span class="news-date">Sep. 2026</span>
         <span class="news-text">Appointed Associate Editor of <a href="https://www.comsoc.org/publications/journals/ieee-ojcoms/ieee-open-journal-communications-society-editorial-board">IEEE Open Journal of the Communications Society</a> and <a href="https://www.comsoc.org/publications/journals/ieee-wcl/ieee-wireless-communications-letters-editorial-board">IEEE Wireless Communications Letters</a>.</span>
+      </li>
+      <li>
+        <span class="news-date">Aug. 2026</span>
+        <span class="news-text">Co-presented a tutorial on reconfigurable wireless systems with Shanpu Shen, Hongyu Li, and Pinjun Zheng at <a href="https://iccc2026.ieee-iccc.org/tutorials">IEEE/CIC ICCC 2026</a>.</span>
+      </li>
+      <li>
+        <span class="news-date">Jul. 2026</span>
+        <span class="news-text">Gave an <a href="https://signalprocessingsociety.org/events/sps-webinar-mimo-ofdm-isac-parameter-estimation-waveform-and-resource-allocation-design">IEEE SPS webinar</a> on MIMO-OFDM ISAC with Zichao Xiao. [<a href="https://rc.signalprocessingsociety.org/education/publication-webinars/sps_edu_web_xiao_071626">video</a>], [<a href="https://rc.signalprocessingsociety.org/education/publication-webinars/sps_edu_web_xiao_071626_sld">slides</a>]</span>
       </li>
       <li>
         <span class="news-date">Apr. 2026</span>

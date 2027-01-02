@@ -29,7 +29,7 @@
   <div class="author__urls-wrapper">
     <ul class="author__urls social-icons">
       {% if author.location %}
-        <li><i class="fa fa-fw fa-map-marker"></i> {{ author.location }}</li>
+        <li class="author__extra"><i class="fa fa-fw fa-map-marker"></i> {{ author.location }}</li>
       {% endif %}
       {% if author.employer %}
         <li><i class="fa fa-fw fa-university"></i> {{ author.employer }}</li>
@@ -52,24 +52,10 @@
           <span id="copy-email-status" class="copy-email-status" role="status" aria-live="polite" aria-atomic="true"></span>
         </li>
       {% endif %}
-      {% if author.keybase %}
+      {% if author.cv %}
         <li>
-          <a href="https://keybase.io/{{ author.keybase }}">
-            <i class="fas fa-fw fa-key"></i> Keybase
-          </a>
-        </li>
-      {% endif %}
-      {% if author.researchgate %}
-        <li>
-          <a href="{{ author.researchgate }}">
-            <i class="fab fa-fw fa-researchgate"></i> ResearchGate
-          </a>
-        </li>
-      {% endif %}
-      {% if author.github %}
-        <li>
-          <a href="https://github.com/{{ author.github }}">
-            <i class="fab fa-fw fa-github"></i> GitHub
+          <a href="{{ author.cv | relative_url }}" download="Rang_Liu_CV.pdf">
+            <i class="fas fa-fw fa-file-pdf"></i> CV (PDF)
           </a>
         </li>
       {% endif %}
@@ -80,17 +66,31 @@
           </a>
         </li>
       {% endif %}
-      {% if author.linkedin %}
+      {% if author.github %}
         <li>
+          <a href="https://github.com/{{ author.github }}">
+            <i class="fab fa-fw fa-github"></i> GitHub
+          </a>
+        </li>
+      {% endif %}
+      {% if author.linkedin %}
+        <li class="author__extra">
           <a href="https://www.linkedin.com/in/{{ author.linkedin }}">
             <i class="fab fa-fw fa-linkedin"></i> LinkedIn
           </a>
         </li>
       {% endif %}
-      {% if author.cv %}
-        <li>
-          <a href="{{ author.cv | relative_url }}" download="Rang_Liu_CV.pdf">
-            <i class="fas fa-fw fa-file-pdf"></i> CV (PDF)
+      {% if author.researchgate %}
+        <li class="author__extra">
+          <a href="{{ author.researchgate }}">
+            <i class="fab fa-fw fa-researchgate"></i> ResearchGate
+          </a>
+        </li>
+      {% endif %}
+      {% if author.keybase %}
+        <li class="author__extra">
+          <a href="https://keybase.io/{{ author.keybase }}">
+            <i class="fas fa-fw fa-key"></i> Keybase
           </a>
         </li>
       {% endif %}

@@ -6,7 +6,7 @@
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: 1.5rem;
-  max-width: 1160px;
+  max-width: $page-width;
   margin: 1.25rem auto 3rem;
   padding: 0 1rem;
 
@@ -30,10 +30,6 @@
 }
 
 .page__content {
-  > p {
-    max-width: 75ch;
-  }
-
   h1[id], h2[id], h3[id], .anchor {
     scroll-margin-top: calc(var(--masthead-height) + var(--subnav-height) + 1rem);
   }
